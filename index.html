@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciencia al día · Agenda científica de Colombia</title>
+<meta name="claude:search" content="Ciencia al día, agenda científica de Colombia: agenda visual de eventos de ciencias naturales en Colombia: congresos, simposios, escuelas y talleres de matemáticas, física, química, biología, ciencias de la Tierra, astronomía y farmacia. Mapa de Colombia con las ciudades sede, línea de tiempo de los próximos 12 meses, tarjetas por rama con colores e íconos y cuenta regresiva. Incluye un formulario para proponer eventos nuevos, que se revisan antes de publicarse. Se busca por texto y se filtra por rama, ciudad, institución, tipo, mes y convocatorias abiertas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800;900&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fa,#070d1f);--card:light-dark(#fff,#101935);--ink:light-dark(#0e1630,#e8ecf6);--mute:light-dark(#56607a,#9aa4bf);--line:light-dark(#dde2ec,#24305a);--band:#0b2a5b;--band2:#06183a;--sun:#fcd116;--red:light-dark(#c4101f,#ff5a66);--chip:light-dark(#eef1f7,#1a2550);--neu:light-dark(#0b2a5b,#84b9f3);--b0:light-dark(#257de0,#338ced);--k0:#fff;--b1:light-dark(#f47230,#e76624);--k1:#1f0e00;--b2:light-dark(#00b894,#00a888);--k2:#03211a;--b3:light-dark(#f2a600,#d28e05);--k3:#1f1500;--b4:light-dark(#ee7fac,#e24d8b);--k4:#2a0715;--b5:light-dark(#008a17,#0aac23);--k5:light-dark(#fff,#04200a);--b6:light-dark(#6a4ce2,#9887ef);--k6:light-dark(#fff,#140a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}button,input,select{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:0;background:radial-gradient(1px 1px at 12% 20%,#fff9,transparent),radial-gradient(1px 1px at 32% 70%,#fff7,transparent),radial-gradient(1.5px 1.5px at 48% 12%,#fff8,transparent),radial-gradient(1px 1px at 66% 40%,#fff6,transparent),radial-gradient(1.5px 1.5px at 84% 80%,#fff7,transparent),radial-gradient(1px 1px at 92% 18%,#fff8,transparent),radial-gradient(circle at 85% 30%,rgba(252,209,22,.14),transparent 45%);pointer-events:none}
+.lh{margin:0;line-height:0}
+.brandlogo{display:block;width:min(100%,640px);height:auto;margin-left:-8px}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;padding:30px 20px 30px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.kick{display:inline-flex;gap:8px;align-items:center;font-weight:600;color:var(--sun);font-size:15px;margin-bottom:10px}
+.kick.sub{font:700 clamp(20px,2.6vw,26px)/1.2 "Red Hat Display",sans-serif;margin:12px 0 0}
+header h1{font-size:clamp(34px,5.6vw,58px);font-weight:900;letter-spacing:-.015em}
+.lead{margin:12px 0 22px;max-width:56ch;color:#c9d4ec;font-size:17px}
+.search{display:flex;gap:8px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.search input{flex:1;border:0;background:transparent;color:#0e1630;padding:12px;outline:none}
+.search button{border:0;background:var(--sun);color:#0b2a5b;font-weight:700;border-radius:10px;padding:0 18px;min-height:44px;cursor:pointer}
+.cta{margin-top:14px;display:inline-flex;align-items:center;gap:8px;border:2px solid var(--sun);background:transparent;color:var(--sun);font-weight:700;border-radius:12px;padding:0 16px;min-height:44px;cursor:pointer}
+.cta:hover{background:var(--sun);color:#0b2a5b}
+.stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:24px}
+.stats div{font-size:14px;color:#c9d4ec}
+.stats strong{display:block;font:900 38px/1 "Red Hat Display",sans-serif;color:#fff}
+.stats .hot strong{color:var(--sun)}
+.next{margin-top:24px;display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px;text-decoration:none;color:#fff;cursor:pointer;text-align:left;width:100%}
+.next .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;color:var(--k,#fff);flex:none}
+.next small{color:var(--sun);font-weight:600;font-size:13px}
+.next b{display:block;font:700 17px/1.2 "Red Hat Display",sans-serif}
+.next span{font-size:14px;color:#c9d4ec}
+.next .cd{margin-left:auto;text-align:center;flex:none}
+.next .cd b{font:900 34px/1 "Red Hat Display",sans-serif;color:var(--sun)}
+.mapbox{position:relative}
+#map{width:100%;max-height:520px;display:block}
+#map .land{fill:rgba(255,255,255,.07);stroke:rgba(252,209,22,.55);stroke-width:1.4;stroke-linejoin:round}
+#map .grid line{stroke:rgba(255,255,255,.06)}
+#map .city{cursor:pointer}
+#map .city circle.halo{fill:var(--sun);opacity:.18}
+#map .city circle.dot{fill:var(--sun);stroke:#0b2a5b;stroke-width:2}
+#map .city.on circle.dot{fill:#fff}
+#map .city.dim{opacity:.35}
+#map .city text{fill:#fff;font:600 12px "Red Hat Text",sans-serif;paint-order:stroke;stroke:#0b2a5b;stroke-width:3px}
+#map .city text.n{fill:#0b2a5b;stroke:none;font:800 11px "Red Hat Display",sans-serif;text-anchor:middle;dominant-baseline:central}
+#map .city:focus-visible circle.dot{stroke:#fff;stroke-width:3}
+.maphint{position:absolute;left:0;bottom:0;font-size:13px;color:#9fb0d6}
+</style>
+<header>
+ <div class="wrap hero">
+  <div>
+   <h1 class="lh"><svg class="brandlogo" viewBox="0 0 700 200" role="img" aria-label="Ciencia al día · Agenda científica de Colombia">
+
+<g transform="translate(10 0)">
+
+<g transform="translate(100 108)" stroke="#0b2a5b" stroke-width="6" stroke-linejoin="round">
+ <path d="M-36 -62L0 -83L36 -62L36 -21L0 0L-36 -21Z" fill="#fcd116"/>
+ <path d="M-72 0L-36 -21L0 0L0 41L-36 62L-72 41Z" fill="#1f5fd1"/>
+ <path d="M0 0L36 -21L72 0L72 41L36 62L0 41Z" fill="#d81e2c"/>
+ <circle r="10" fill="#fff"/>
+ <circle cx="0" cy="-42" r="6" fill="#0b2a5b" stroke="none"/>
+ <circle cx="-36" cy="20" r="6" fill="#fff" stroke="none"/>
+ <circle cx="36" cy="20" r="6" fill="#fff" stroke="none"/>
+</g>
+</g>
+
+
+
+<text x="215" y="108" fill="#fff" font-family="'Red Hat Display','Montserrat','Segoe UI',Arial,sans-serif" font-size="54" font-weight="900" letter-spacing="-1">Ciencia al día</text>
+<text x="218" y="150" fill="#fcd116" font-family="'Red Hat Display','Montserrat','Segoe UI',Arial,sans-serif" font-size="24" font-weight="700">Agenda científica de Colombia</text>
+</svg></h1>
+   <p class="lead">Congresos, simposios, escuelas y talleres de matemáticas, física, química, biología, ciencias de la Tierra, astronomía y farmacia en todo el país.</p>
+   <form class="search" id="f" role="search">
+    <input id="q" type="search" placeholder="Ej.: botánica, Medellín, exoplanetas, Universidad Nacional" aria-label="Buscar eventos" autocomplete="off">
+    <button type="submit">Buscar</button>
+   </form>
+   <button type="button" class="cta" data-prop>
+    <svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Proponer un evento
+   </button>
+   <div class="stats">
+    <div><strong id="sUp">–</strong>próximos eventos</div>
+    <div class="hot"><strong id="sCall">–</strong>convocatorias abiertas</div>
+    <div><strong id="sCity">–</strong>ciudades sede</div>
+    <div><strong id="sUpd">–</strong>actualizado</div>
+   </div>
+   <button type="button" class="next" id="next" hidden></button>
+  </div>
+  <div class="mapbox">
+   <svg id="map" viewBox="0 0 380 510" role="group" aria-label="Mapa de Colombia con las ciudades sede de eventos"></svg>
+   <div class="maphint">Toca una ciudad para filtrar</div>
+  </div>
+ </div>
+</header>
+
+<style>
+.branches{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:-22px;position:relative}
+@media(max-width:1100px){.branches{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.branches{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.branches{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.br{border:0;border-radius:16px;padding:16px 14px;text-align:left;cursor:pointer;color:var(--k,#fff);background:var(--c);min-height:120px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 8px 22px rgba(11,42,91,.18);transition:transform .15s}
+.br:hover{transform:translateY(-2px)}
+.br svg.i{font-size:30px;stroke-width:1.8}
+.br b{font:900 30px/1 "Red Hat Display",sans-serif}
+.br span{font-weight:600;font-size:15px}
+.br[aria-pressed=false].some{filter:saturate(.35) brightness(.9);opacity:.7}
+.br .row{display:flex;justify-content:space-between;align-items:flex-start}
+.tl{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 10px}
+.tl h2{font-size:17px;margin-bottom:8px}
+.tl .track{position:relative;height:74px}
+.tl .axis{position:absolute;left:0;right:0;top:38px;height:2px;background:var(--line)}
+.tl .mo{position:absolute;top:44px;font-size:12px;color:var(--mute);transform:translateX(-50%);text-transform:capitalize}
+.tl .tick{position:absolute;top:33px;width:1px;height:12px;background:var(--line)}
+.tl .pt{position:absolute;top:24px;width:26px;height:26px;margin-left:-13px;border-radius:50%;border:3px solid var(--card);background:var(--c);cursor:pointer;display:grid;place-items:center;color:var(--k,#fff);padding:0}
+.tl .pt svg.i{font-size:13px}
+.tl .pt.up{top:2px}
+.tl .today{position:absolute;top:14px;bottom:26px;width:2px;background:var(--red)}
+.tl .today::after{content:"hoy";position:absolute;top:-14px;left:4px;font-size:11px;color:var(--red);font-weight:600}
+</style>
+<div class="wrap">
+ <div class="branches" id="branches" aria-label="Ramas de las ciencias naturales"></div>
+ <div class="tl"><h2>Próximos 12 meses</h2><div class="track" id="track"></div></div>
+</div>
+
+<style>
+main{padding:26px 0 56px}
+.grid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:26px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+aside{align-self:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+@media(min-width:861px){aside{position:sticky;top:16px}}
+aside label{display:block;font-size:13px;font-weight:600;color:var(--mute);margin:14px 0 4px}
+aside label:first-child{margin-top:0}
+aside select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:transparent;min-height:44px;cursor:pointer;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--band);color:#fff;font-weight:600}
+.chk{display:flex!important;align-items:center;gap:10px;min-height:44px;color:var(--ink)!important;font-size:15px!important;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--band)}
+.propbox{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+.propbox p{margin:4px 0 10px;color:var(--mute)}
+.propb{width:100%;min-height:44px;border:0;border-radius:10px;background:var(--band);color:#fff;font-weight:700;cursor:pointer}
+:root[data-theme=dark] .propb{background:var(--sun);color:#0b2a5b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .propb{background:var(--sun);color:#0b2a5b}}
+#reset{margin-top:14px;width:100%;min-height:44px;border:1px dashed var(--line);background:transparent;border-radius:10px;cursor:pointer;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.bar h2{font-size:24px}
+#count{color:var(--mute);font-size:15px}
+.active{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.active button{border:0;background:var(--sun);color:#0b2a5b;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;cursor:pointer;min-height:30px}
+.mhead{font:800 15px "Red Hat Display",sans-serif;color:var(--mute);margin:26px 0 10px;text-transform:capitalize;display:flex;align-items:center;gap:10px}
+.mhead::after{content:"";flex:1;height:2px;background:var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.ev{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;scroll-margin-top:20px}
+.ev.flash{outline:3px solid var(--sun)}
+.ev.past{opacity:.7}
+.ev .top{background:var(--c);color:var(--k,#fff);padding:14px 16px;display:flex;gap:12px;align-items:center;position:relative;overflow:hidden}
+.ev .top svg.big{position:absolute;right:-14px;bottom:-18px;font-size:92px;opacity:.18;stroke-width:1.5}
+.ev .date{background:rgba(0,0,0,.18);border-radius:10px;padding:6px 10px;text-align:center;flex:none}
+.ev .date b{display:block;font:900 26px/1 "Red Hat Display",sans-serif}
+.ev .date span{font-size:12px;text-transform:uppercase}
+.ev .date.tbc b{font-size:15px}
+.ev .br2{font-weight:700;font-size:14px;display:flex;align-items:center;gap:6px}
+.ev .cnt{font-size:13px;opacity:.92}
+.ev .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ev h3{font-size:18px;font-weight:800}
+.ev h3 a{text-decoration:none}.ev h3 a:hover{text-decoration:underline}
+.meta{color:var(--mute);font-size:14px;display:grid;gap:3px}
+.meta div{display:flex;gap:6px;align-items:flex-start}
+.meta svg.i{margin-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.tags button{border:0;background:var(--chip);border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer;min-height:30px}
+.call{font-size:14px;font-weight:600;color:var(--red);display:flex;gap:6px;align-items:flex-start}
+.call.open::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--red);margin-top:7px}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--mute)}
+.status{color:var(--mute);padding:20px 0}
+</style>
+<style>
+.cif{margin-top:26px}
+.cif .hd{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.cif h2{font-size:24px}
+.cif .hd span{color:var(--mute);font-size:15px}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.cc h3{font-size:16px;font-weight:800;margin-bottom:12px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-top:14px}
+.hb{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 2em;align-items:center;gap:10px;width:100%;border:0;background:none;padding:4px 0;cursor:pointer;text-align:left;min-height:34px;font-size:14px;border-radius:8px}
+.hb:hover .lb{text-decoration:underline}
+.hb .lb{display:flex;gap:6px;align-items:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.hb .lb span{overflow:hidden;text-overflow:ellipsis}
+.hb .fill{display:block;height:14px;background:var(--c,var(--neu));border-radius:0 4px 4px 0;min-width:3px}
+.hb .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.hb.on .lb{font-weight:800}
+.hb.zero .fill{background:var(--line)}
+.hb.zero{color:var(--mute)}
+.mc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;height:200px}
+.mcol{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;border:0;background:none;padding:0;cursor:pointer;color:inherit;min-width:0}
+.mcol:disabled{cursor:default}
+.mcol .tot{font:800 15px "Red Hat Display",sans-serif;text-align:center;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.mcol .stk{display:flex;flex-direction:column;gap:2px;margin:0 14%}
+.mcol .stk i{display:block;background:var(--c)}
+.mcol .stk i:first-child{border-radius:4px 4px 0 0}
+.mcol .base{height:2px;background:var(--line);margin-top:0}
+.mcol .ml{font-size:12px;color:var(--mute);text-align:center;margin-top:6px}
+.mcol:hover .stk{filter:brightness(1.08)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13px;color:var(--mute)}
+.leg span{display:flex;align-items:center;gap:6px}
+.leg i{width:12px;height:12px;border-radius:3px;background:var(--c)}
+@media(max-width:520px){.mc{gap:3px}.mcol .stk{margin:0 6%}.mcol .tot{font-size:12px}.mcol .ml{font-size:11px}}
+</style>
+
+
+<main>
+ <div class="wrap grid">
+  <aside aria-label="Filtros">
+   <label>Cuándo</label>
+   <div class="seg" id="when">
+    <button type="button" data-v="up" aria-pressed="true">Próximos</button>
+    <button type="button" data-v="past" aria-pressed="false">Pasados</button>
+    <button type="button" data-v="all" aria-pressed="false">Todos</button>
+   </div>
+   <label for="fCity">Ciudad</label><select id="fCity"></select>
+   <label for="fInst">Institución</label><select id="fInst"></select>
+   <label for="fDisc">Disciplina</label><select id="fDisc"></select>
+   <label for="fType">Tipo de evento</label><select id="fType"></select>
+   <label for="fMod">Modalidad</label><select id="fMod"></select>
+   <label class="chk"><input type="checkbox" id="fCall"> Solo con convocatoria abierta</label>
+   <button type="button" id="reset">Quitar todos los filtros</button>
+   <div class="propbox"><b>¿Falta un evento?</b><p>Si organizas o conoces un evento de ciencias naturales en Colombia, propónlo y lo revisamos para agregarlo.</p><button type="button" class="propb" data-prop>Proponer un evento</button></div>
+  </aside>
+  <section aria-live="polite">
+   <div class="bar"><h2 id="ttl">Próximos eventos</h2><span id="count"></span></div>
+   <div class="active" id="active"></div>
+   <div id="list"><p class="status">Cargando eventos…</p></div>
+  </section>
+ </div>
+</main>
+
+<style>
+footer{background:var(--band2);color:#c9d4ec;padding:32px 0;font-size:15px}
+footer h2{color:#fff;font-size:20px;margin-bottom:8px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+footer p{margin:0 0 8px;max-width:62ch}
+</style>
+<style>
+dialog#prop{border:0;border-radius:18px;padding:0;width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+dialog#prop::backdrop{background:rgba(6,24,58,.6)}
+.ph{background:var(--band);color:#fff;padding:20px 22px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;position:sticky;top:0;z-index:1}
+.ph h2{font-size:24px}.ph p{margin:4px 0 0;color:#c9d4ec;font-size:14px}
+.ph button{border:0;background:rgba(255,255,255,.12);color:#fff;width:44px;height:44px;border-radius:10px;cursor:pointer;font-size:20px;flex:none}
+#pf{padding:18px 22px 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}
+@media(max-width:600px){#pf{grid-template-columns:minmax(0,1fr)}}
+#pf .full{grid-column:1/-1}
+#pf label{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:4px}
+#pf label i{color:var(--red);font-style:normal}
+#pf input,#pf select,#pf textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 10px;color:var(--ink)}
+#pf textarea{min-height:70px;resize:vertical}
+#pf input:invalid.touched,#pf select:invalid.touched{border-color:var(--red)}
+.pnote{font-size:13px;color:var(--mute);margin:0}
+.pact{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.pact button{min-height:44px;border-radius:10px;padding:0 18px;font-weight:700;cursor:pointer}
+.pact .sec{border:1px solid var(--line);background:transparent}
+.pact .pri{border:0;background:var(--sun);color:#0b2a5b}
+.pact .pri:disabled{opacity:.6;cursor:wait}
+#pmsg{grid-column:1/-1;border-radius:12px;padding:12px 14px;font-size:15px}
+#pmsg.ok{background:light-dark(#e6f6ea,#0f2e1a);color:light-dark(#0b5a22,#8fe3a6)}
+#pmsg.err{background:light-dark(#fde8ea,#3a1218);color:var(--red)}
+#pmsg pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:var(--bg);color:var(--ink);padding:10px;border-radius:8px;margin:10px 0 8px;max-height:220px;overflow:auto}
+#mine{padding:0 22px 22px}
+#mine h3{font-size:16px;margin:0 0 8px}
+#mine ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+#mine li{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+#mine .est{font-weight:700;flex:none}
+</style>
+<dialog id="prop" aria-labelledby="propT">
+ <div class="ph"><div><h2 id="propT">Proponer un evento</h2><p>Lo revisamos y, si es de ciencias naturales en Colombia y tiene sitio oficial, lo agregamos en un día.</p></div><button type="button" id="pclose" aria-label="Cerrar">✕</button></div>
+ <form id="pf" novalidate>
+  <div class="full"><label for="p_titulo">Nombre del evento <i>*</i></label><input id="p_titulo" name="titulo" required maxlength="200" placeholder="Ej.: XIV Congreso Colombiano de Física"></div>
+  <div><label for="p_area">Rama <i>*</i></label><select id="p_area" name="area" required><option value="">Elige una</option></select></div>
+  <div><label for="p_disciplina">Disciplina o campo</label><input id="p_disciplina" name="disciplina" maxlength="80" placeholder="Ej.: Física de materiales"></div>
+  <div><label for="p_tipo">Tipo de evento <i>*</i></label><select id="p_tipo" name="tipo" required><option value="">Elige uno</option><option>Congreso</option><option>Simposio</option><option>Conferencia</option><option>Escuela</option><option>Taller</option><option>Encuentro</option><option>Seminario</option></select></div>
+  <div><label for="p_modalidad">Modalidad <i>*</i></label><select id="p_modalidad" name="modalidad" required><option>Presencial</option><option>Híbrida</option><option>Virtual</option></select></div>
+  <div class="full"><label for="p_institucion">Institución u organizadores <i>*</i></label><input id="p_institucion" name="institucion" required maxlength="200" placeholder="Ej.: Universidad del Valle · Sociedad Colombiana de Física"></div>
+  <div><label for="p_ciudad">Ciudad <i>*</i></label><input id="p_ciudad" name="ciudad" required maxlength="80" list="p_ciudades" placeholder="Ej.: Cali"><datalist id="p_ciudades"></datalist></div>
+  <div><label for="p_url">Enlace oficial <i>*</i></label><input id="p_url" name="url" type="url" required maxlength="400" placeholder="https://…" pattern="https?://.+"></div>
+  <div><label for="p_inicio">Fecha de inicio <i>*</i></label><input id="p_inicio" name="inicio" type="date" required></div>
+  <div><label for="p_fin">Fecha de cierre del evento</label><input id="p_fin" name="fin" type="date"></div>
+  <div class="full"><label for="p_temas">Temas (separados por comas)</label><input id="p_temas" name="temas" maxlength="200" placeholder="Ej.: materia condensada, óptica, enseñanza"></div>
+  <div><label for="p_conv">Convocatoria abierta (opcional)</label><input id="p_conv" name="convocatoria" maxlength="160" placeholder="Ej.: Resúmenes hasta el 30 de marzo"></div>
+  <div><label for="p_cierre">Fecha límite de la convocatoria</label><input id="p_cierre" name="cierre" type="date"></div>
+  <div class="full"><label for="p_contacto">Tu nombre o correo (opcional)</label><input id="p_contacto" name="contacto" maxlength="120" placeholder="Por si necesitamos confirmar algún dato"></div>
+  <p class="pnote full" id="pnote">Quien administra la página verá tu propuesta y la cuenta con la que la enviaste. No se publica nada hasta revisarla.</p>
+  <div id="pmsg" hidden></div>
+  <div class="pact full"><button type="button" class="sec" id="pcancel">Cancelar</button><button type="submit" class="pri" id="psend">Enviar propuesta</button></div>
+ </form>
+ <div id="mine" hidden><h3>Tus propuestas</h3><ul id="mineL"></ul></div>
+</dialog>
+
+<footer>
+ <div class="wrap cols">
+  <div>
+   <h2>Cómo se actualiza</h2>
+   <p>Cada día una búsqueda automática revisa sitios de facultades de ciencias, sociedades científicas, la Academia Colombiana de Ciencias Exactas, Físicas y Naturales y Minciencias, y agrega los eventos nuevos con su enlace oficial.</p>
+   <p>Confirma siempre fechas y costos en el sitio del evento antes de inscribirte.</p>
+  </div>
+  <div>
+   <h2>Qué entra aquí</h2>
+   <p>Ciencias naturales o básicas: matemáticas (con estadística), física, química (con ciencia de materiales), biología (con ecología y genética), ciencias de la Tierra y del mar, astronomía, y farmacia (ciencias farmacéuticas y farmacología). El mapa es esquemático.</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+const IC={
+"Matemáticas":'<path d="M18 4H6l6 8-6 8h12"/>',
+"Física":'<circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-60 12 12)"/>',
+"Química":'<path d="M9 3h6M10 3v6L4.6 18.6A1.6 1.6 0 0 0 6 21h12a1.6 1.6 0 0 0 1.4-2.4L14 9V3"/><path d="M7 15h10"/>',
+"Biología":'<path d="M5 20C5 10 11 4 20 4c0 9-6 15-15 15z"/><path d="M5 20l9-9"/>',
+"Ciencias de la Tierra":'<path d="M2 20l7-12 4 6 3-4 6 10z"/><path d="M7.5 10.5l1.5 1.5 1.5-1.5"/>',
+"Astronomía":'<circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="11" ry="3.5" transform="rotate(-20 12 12)"/>',
+"Farmacia":'<rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/>'
+};
+const COL={"Matemáticas":"var(--b0);--k:var(--k0)","Física":"var(--b1);--k:var(--k1)","Química":"var(--b2);--k:var(--k2)","Ciencias de la Tierra":"var(--b3);--k:var(--k3)","Astronomía":"var(--b4);--k:var(--k4)","Biología":"var(--b5);--k:var(--k5)","Farmacia":"var(--b6);--k:var(--k6)"};
+const SW=a=>"var(--b"+AREAS0.indexOf(a)+")";
+const AREAS=Object.keys(COL),AREAS0=AREAS;
+const icon=(a,cls="i")=>'<svg class="'+cls+'" viewBox="0 0 24 24" aria-hidden="true">'+(IC[a]||'<circle cx="12" cy="12" r="6"/>')+'</svg>';
+const CITY={"Bogotá":[-74.08,4.61],"Medellín":[-75.57,6.25],"Cali":[-76.53,3.45],"Barranquilla":[-74.8,10.96],"Cartagena":[-75.51,10.39],"Santa Marta":[-74.2,11.24],"Bucaramanga":[-73.12,7.12],"Cúcuta":[-72.5,7.89],"Pereira":[-75.69,4.81],"Manizales":[-75.51,5.07],"Armenia":[-75.68,4.53],"Ibagué":[-75.23,4.44],"Tunja":[-73.36,5.53],"Villavicencio":[-73.63,4.14],"Neiva":[-75.28,2.93],"Popayán":[-76.61,2.44],"Pasto":[-77.28,1.21],"Florencia":[-75.61,1.61],"Montería":[-75.88,8.75],"Sincelejo":[-75.4,9.3],"Valledupar":[-73.25,10.46],"La Paz (Cesar)":[-73.17,10.39],"Riohacha":[-72.91,11.54],"Quibdó":[-76.65,5.69],"Yopal":[-72.4,5.34],"Leticia":[-69.94,-4.21],"San Andrés":[-81.7,12.58],"Rionegro":[-75.37,6.15],"Palmira":[-76.3,3.53],"Duitama":[-73.03,5.83],"Sogamoso":[-72.93,5.71],"Girardot":[-74.8,4.3],"Buenaventura":[-77.07,3.88],"Tumaco":[-78.79,1.8],"Mocoa":[-76.65,1.15],"San José del Guaviare":[-72.64,2.57],"Arauca":[-70.76,7.08],"Puerto Carreño":[-67.49,6.19],"Inírida":[-67.92,3.87],"Mitú":[-70.23,1.25]};
+const OUT=[[-71.7,12.4],[-71.1,11.9],[-72.2,11.1],[-72.5,10.5],[-73,9.3],[-72.8,8.5],[-72.4,8],[-72.3,7.4],[-71.2,7],[-70.1,7],[-69.4,6.1],[-67.8,6.2],[-67.4,5.5],[-67.8,4.5],[-67.8,2.8],[-67.2,2.3],[-67.1,1.2],[-67.6,0.9],[-69.5,0.8],[-70,0.6],[-70,-0.2],[-69.6,-0.6],[-69.4,-1.2],[-69.9,-4.2],[-70.7,-3.8],[-70.3,-2.6],[-71.5,-2.3],[-72.9,-2.4],[-73.7,-1.3],[-75.2,-0.1],[-77,0.4],[-78.8,1.4],[-78.4,2.6],[-77.3,3.9],[-77.4,5.5],[-77.3,6.6],[-77.9,7.2],[-77.2,8.6],[-76.8,8.1],[-76.2,9.3],[-75.6,10.4],[-74.8,11],[-74.2,11.3],[-73.3,11.3],[-72.2,11.9]];
+const P=(lon,lat)=>[((lon+79.4)*29.5).toFixed(1),((12.8-lat)*29.5).toFixed(1)];
+const MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const MESL=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const pd=s=>{if(!s)return null;const[y,m,d]=String(s).split("-").map(Number);return y?new Date(y,(m||1)-1,d||1):null};
+const t=new Date();const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+const st={q:"",area:"",when:"up",city:"",inst:"",disc:"",type:"",mod:"",call:false};
+let EV=[];
+
+const start=e=>pd(e.inicio)||pd(e.mes);
+const end=e=>pd(e.fin)||pd(e.inicio)||(pd(e.mes)?new Date(pd(e.mes).getFullYear(),pd(e.mes).getMonth()+1,0):null);
+const isPast=e=>{const x=end(e);return x?x<today:false};
+const callOpen=e=>{const c=pd(e.cierre);return !!e.convocatoria&&!isPast(e)&&(!c||c>=today)};
+const insts=e=>String(e.institucion||"").split("·").map(s=>s.trim()).filter(Boolean);
+const days=d=>Math.round((d-today)/864e5);
+const coord=e=>(e.lat!=null&&e.lon!=null)?[+e.lon,+e.lat]:CITY[e.ciudad];
+function when(e){
+ const a=pd(e.inicio),b=end(e);if(!a)return e.fechaTexto||"Fecha por confirmar";
+ if(a<=today&&b>=today)return"En curso";
+ if(b<today)return"Finalizado";
+ const n=days(a);return n==0?"Hoy":n==1?"Mañana":"En "+n+" días";
+}
+function fmtRange(e){
+ const a=pd(e.inicio),b=pd(e.fin);
+ if(!a)return e.fechaTexto||"Fecha por confirmar";
+ if(!b||+a==+b)return a.getDate()+" "+MES[a.getMonth()]+" "+a.getFullYear();
+ if(a.getMonth()==b.getMonth()&&a.getFullYear()==b.getFullYear())return a.getDate()+"–"+b.getDate()+" "+MES[a.getMonth()]+" "+a.getFullYear();
+ return a.getDate()+" "+MES[a.getMonth()]+" – "+b.getDate()+" "+MES[b.getMonth()]+" "+b.getFullYear();
+}
+const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y,"es"));
+function opts(sel,vals,label){sel.innerHTML='<option value="">'+label+'</option>'+vals.map(v=>'<option>'+esc(v)+'</option>').join("");sel.value=vals.includes(st[sel.dataset.k])?st[sel.dataset.k]:""}
+
+function match(e,skip){
+ if(st.when=="up"&&isPast(e))return false;
+ if(st.when=="past"&&!isPast(e))return false;
+ if(skip!="area"&&st.area&&e.area!=st.area)return false;
+ if(skip!="city"&&st.city&&e.ciudad!=st.city)return false;
+ if(st.inst&&!insts(e).includes(st.inst))return false;
+ if(st.disc&&e.disciplina!=st.disc)return false;
+ if(st.type&&e.tipo!=st.type)return false;
+ if(st.mod&&e.modalidad!=st.mod)return false;
+ if(st.call&&!callOpen(e))return false;
+ if(st.q){const hay=norm([e.titulo,e.area,e.disciplina,(e.temas||[]).join(" "),e.institucion,e.ciudad,e.tipo,e.modalidad,e.convocatoria].join(" "));
+  if(!norm(st.q).split(/\s+/).filter(Boolean).every(w=>hay.includes(w)))return false}
+ return true;
+}
+
+function drawMapBase(){
+ let g='<g class="grid">';for(let lon=-78;lon<=-66;lon+=2){const[x]=P(lon,0);g+='<line x1="'+x+'" y1="0" x2="'+x+'" y2="510"/>'}
+ for(let lat=-4;lat<=12;lat+=2){const[,y]=P(0,lat);g+='<line x1="0" y1="'+y+'" x2="380" y2="'+y+'"/>'}g+='</g>';
+ $("map").innerHTML=g+'<path class="land" d="M'+OUT.map(p=>P(...p).join(",")).join("L")+'Z"/><g id="cities"></g>';
+}
+function renderMap(){
+ const base=EV.filter(e=>match(e,"city"));const by={};
+ for(const e of base){const c=coord(e);if(!c)continue;(by[e.ciudad]=by[e.ciudad]||{c,n:0}).n++}
+ const list=Object.entries(by).sort((a,b)=>b[1].n-a[1].n);
+ $("cities").innerHTML=list.map(([name,{c,n}])=>{const[x,y]=P(...c);const r=7+Math.sqrt(n)*4;const left=+x>270;
+  return '<g class="city'+(st.city==name?' on':st.city?' dim':'')+'" tabindex="0" role="button" data-city="'+esc(name)+'" aria-label="'+esc(name)+': '+n+' eventos"><circle class="halo" cx="'+x+'" cy="'+y+'" r="'+(r+7)+'"/><circle class="dot" cx="'+x+'" cy="'+y+'" r="'+r+'"/><text class="n" x="'+x+'" y="'+y+'">'+n+'</text><text x="'+(left?+x-r-5:+x+r+5)+'" y="'+(+y+4)+'"'+(left?' text-anchor="end"':'')+'>'+esc(name)+'</text></g>'}).join("");
+}
+function renderBranches(){
+ const base=EV.filter(e=>match(e,"area"));
+ $("branches").innerHTML=AREAS.map(a=>{const n=base.filter(e=>e.area==a).length;
+  return '<button type="button" class="br'+(st.area?' some':'')+'" style="--c:'+COL[a]+'" data-a="'+esc(a)+'" aria-pressed="'+(st.area==a)+'"><div class="row">'+icon(a)+'<b>'+n+'</b></div><span>'+esc(a)+'</span></button>'}).join("");
+}
+function renderTimeline(){
+ const t0=new Date(today.getFullYear(),today.getMonth(),1),t1=new Date(today.getFullYear(),today.getMonth()+12,1),span=t1-t0;
+ const pos=d=>((d-t0)/span*100);let h='<div class="axis"></div>';
+ for(let i=0;i<=12;i++){const d=new Date(t0.getFullYear(),t0.getMonth()+i,1);h+='<div class="tick" style="left:'+pos(d)+'%"></div>';if(i<12)h+='<div class="mo" style="left:'+pos(new Date(d.getFullYear(),d.getMonth(),15))+'%">'+MES[d.getMonth()]+'</div>'}
+ h+='<div class="today" style="left:'+pos(today)+'%"></div>';
+ const pts=EV.filter(e=>pd(e.inicio)&&!isPast(e)&&match(Object.assign({},e,{}))&&pd(e.inicio)<t1).sort((a,b)=>pd(a.inicio)-pd(b.inicio));
+ let lastX=-99,flip=false;
+ for(const e of pts){const x=pos(pd(e.inicio)<today?today:pd(e.inicio));flip=(x-lastX<3)?!flip:false;lastX=x;
+  h+='<button type="button" class="pt'+(flip?' up':'')+'" style="left:'+x+'%;--c:'+(COL[e.area]||"#888")+'" data-go="'+esc(e.id)+'" title="'+esc(e.titulo)+' · '+esc(fmtRange(e))+'" aria-label="'+esc(e.titulo)+', '+esc(fmtRange(e))+'">'+icon(e.area)+'</button>'}
+ $("track").innerHTML=h;
+}
+function renderNext(){
+ const up=EV.filter(e=>pd(e.inicio)&&end(e)>=today).sort((a,b)=>pd(a.inicio)-pd(b.inicio));
+ const e=up.find(x=>pd(x.inicio)>today)||up[0];const b=$("next");
+ if(!e){b.hidden=true;return}b.hidden=false;b.dataset.go=e.id;
+ const a=pd(e.inicio),n=days(a);
+ b.innerHTML='<div class="ic" style="background:'+(COL[e.area]||"#888")+'">'+icon(e.area)+'</div><div><small>Lo próximo</small><b>'+esc(e.titulo)+'</b><span>'+esc(fmtRange(e))+' · '+esc(e.ciudad)+'</span></div><div class="cd">'+(n>0?'<b>'+n+'</b><span>días</span>':'<b>Ya</b><span>en curso</span>')+'</div>';
+}
+function card(e){
+ const a=pd(e.inicio),past=isPast(e),c=COL[e.area]||"#5a6480";
+ const d=a?'<div class="date"><b>'+a.getDate()+'</b><span>'+MES[a.getMonth()]+'</span></div>':'<div class="date tbc"><b>Por<br>confirmar</b></div>';
+ let call="";if(e.convocatoria&&!past){const cl=pd(e.cierre),open=callOpen(e);
+  call='<div class="call'+(open?' open':'')+'">'+(open?'':'Cerrada · ')+esc(e.convocatoria)+(cl&&open?' · cierra '+cl.getDate()+' '+MES[cl.getMonth()]+' '+cl.getFullYear():'')+'</div>'}
+ return '<article class="ev'+(past?' past':'')+'" id="ev-'+esc(e.id)+'" style="--c:'+c+'"><div class="top">'+icon(e.area,"i big")+d+'<div><div class="br2">'+icon(e.area)+esc(e.area)+'</div><div class="cnt">'+esc(when(e))+' · '+esc(e.tipo)+'</div></div></div>'
+ +'<div class="body"><h3><a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.titulo)+'</a></h3>'
+ +'<div class="meta"><div><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>'+esc(fmtRange(e))+(e.modalidad?' · '+esc(e.modalidad):'')+'</div>'
+ +'<div><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>'+esc(e.ciudad)+'</div>'
+ +'<div><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>'+esc(e.institucion)+'</div></div>'+call
+ +'<div class="tags">'+(e.disciplina?'<button type="button" data-disc="'+esc(e.disciplina)+'">'+esc(e.disciplina)+'</button>':'')+(e.temas||[]).map(x=>'<button type="button" data-q="'+esc(x)+'">'+esc(x)+'</button>').join("")+'</div></div></article>';
+}
+function hbars(rows,kind,cur,max){
+ const mx=Math.max(1,max||Math.max(0,...rows.map(r=>r[1])));
+ return rows.map(([name,n,c])=>'<button type="button" class="hb'+(cur==name?' on':'')+(n?'':' zero')+'" data-k="'+kind+'" data-v="'+esc(name)+'"'+(c?' style="--c:'+c+'"':'')+' aria-label="'+esc(name)+': '+n+' eventos"><span class="lb">'+(kind=="area"?icon(name):'')+'<span>'+esc(name)+'</span></span><span class="tr"><span class="fill" style="width:'+(n/mx*100)+'%"></span></span><span class="v">'+n+'</span></button>').join("")||'<p class="status">Sin datos</p>';
+}
+function count(list,f){const m=new Map();for(const e of list)for(const k of [].concat(f(e)))if(k)m.set(k,(m.get(k)||0)+1);return [...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"es"))}
+function renderStats(r){
+ $("cifS").textContent=(st.when=="past"?"Eventos pasados":st.when=="all"?"Todos los eventos":"Próximos eventos")+" con los filtros actuales · "+r.length;
+ const past=st.when=="past";const t0=new Date(today.getFullYear(),today.getMonth()+(past?-11:0),1);
+ const ms=[];for(let i=0;i<12;i++){const d=new Date(t0.getFullYear(),t0.getMonth()+i,1);ms.push({y:d.getFullYear(),m:d.getMonth(),ev:[]})}
+ for(const e of r){const s=start(e);if(!s)continue;const x=ms.find(o=>o.y==s.getFullYear()&&o.m==s.getMonth());if(x)x.ev.push(e)}
+ const mx=Math.max(1,...ms.map(o=>o.ev.length));
+ $("mT").textContent=past?"Eventos por mes · últimos 12 meses":"Eventos por mes · próximos 12 meses";
+ $("mchart").innerHTML=ms.map(o=>{const n=o.ev.length;const segs=AREAS.slice().reverse().map(a=>{const k=o.ev.filter(e=>e.area==a).length;return k?'<i style="--c:'+SW(a)+';height:'+(k/mx*140)+'px" title="'+esc(a)+': '+k+'"></i>':''}).join("");
+  const first=o.ev.slice().sort((a,b)=>start(a)-start(b))[0];
+  return '<button type="button" class="mcol"'+(first?' data-go="'+esc(first.id)+'"':' disabled')+' aria-label="'+MESL[o.m]+' '+o.y+': '+n+' eventos" title="'+MESL[o.m]+' '+o.y+': '+n+(n==1?' evento':' eventos')+'"><span class="tot">'+(n||"")+'</span><span class="stk">'+segs+'</span><span class="base"></span><span class="ml">'+MES[o.m]+(o.m==0?"<br>"+o.y:"")+'</span></button>'}).join("");
+ const used=AREAS.filter(a=>r.some(e=>e.area==a));
+ $("leg").innerHTML=used.map(a=>'<span><i style="--c:'+SW(a)+'"></i>'+esc(a)+'</span>').join("");
+}
+function renderActive(){
+ const f=[];if(st.q)f.push(["q","“"+st.q+"”"]);if(st.area)f.push(["area",st.area]);if(st.city)f.push(["city",st.city]);if(st.inst)f.push(["inst",st.inst]);if(st.disc)f.push(["disc",st.disc]);if(st.type)f.push(["type",st.type]);if(st.mod)f.push(["mod",st.mod]);if(st.call)f.push(["call","Convocatoria abierta"]);
+ $("active").innerHTML=f.map(([k,v])=>'<button type="button" data-k="'+k+'" aria-label="Quitar filtro '+esc(v)+'">'+esc(v)+' ✕</button>').join("");
+}
+function render(){
+ renderBranches();renderMap();renderTimeline();renderActive();
+ for(const id of["fCity","fInst","fDisc","fType","fMod"])$(id).value=st[$(id).dataset.k]||"";
+ $("fCall").checked=st.call;for(const b of $("when").children)b.setAttribute("aria-pressed",b.dataset.v==st.when);
+ let r=EV.filter(e=>match(e));
+ r.sort((x,y)=>{const a=start(x),b=start(y);const v=(a?+a:9e15)-(b?+b:9e15);return st.when=="past"?-v:v});
+ $("ttl").textContent=st.when=="past"?"Eventos pasados":st.when=="all"?"Todos los eventos":"Próximos eventos";
+ $("count").textContent=r.length+(r.length==1?" evento":" eventos");
+ if(!r.length){$("list").innerHTML='<div class="empty">No hay eventos con estos filtros. Prueba otra palabra o quita algún filtro.</div>';return}
+ let out="",last="",open=false;
+ for(const e of r){const s=start(e);const k=s&&e.inicio?MESL[s.getMonth()]+" "+s.getFullYear():"Fecha por confirmar";
+  if(k!=last){if(open)out+='</div>';out+='<h3 class="mhead">'+esc(k)+'</h3><div class="cards">';open=true;last=k}out+=card(e)}
+ $("list").innerHTML=out+(open?'</div>':'');
+}
+function fill(){
+ opts($("fCity"),uniq(EV.map(e=>e.ciudad)),"Todas las ciudades");
+ opts($("fInst"),uniq(EV.flatMap(insts)),"Todas las instituciones");
+ opts($("fDisc"),uniq(EV.map(e=>e.disciplina)),"Todas las disciplinas");
+ opts($("fType"),uniq(EV.map(e=>e.tipo)),"Todos los tipos");
+ opts($("fMod"),uniq(EV.map(e=>e.modalidad)),"Todas las modalidades");
+ const up=EV.filter(e=>!isPast(e));
+ $("sUp").textContent=up.length;$("sCall").textContent=EV.filter(callOpen).length;$("sCity").textContent=uniq(up.map(e=>e.ciudad)).length;
+}
+function go(id){
+ const e=EV.find(x=>x.id==id);if(!e)return;
+ if(!match(e)){Object.assign(st,{q:"",area:"",city:"",inst:"",disc:"",type:"",mod:"",call:false,when:isPast(e)?"past":"up"});$("q").value="";render()}
+ const el=document.getElementById("ev-"+id);if(!el)return;
+ el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600);
+}
+const toList=()=>window.scrollTo({top:document.querySelector("main").offsetTop-8,behavior:"smooth"});
+
+for(const[id,k]of[["fCity","city"],["fInst","inst"],["fDisc","disc"],["fType","type"],["fMod","mod"]]){$(id).dataset.k=k;$(id).addEventListener("change",ev=>{st[k]=ev.target.value;render()})}
+$("f").addEventListener("submit",ev=>{ev.preventDefault();st.q=$("q").value.trim();render();toList()});
+let tm;$("q").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{st.q=$("q").value.trim();render()},180)});
+$("branches").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.area=st.area==b.dataset.a?"":b.dataset.a;render()});
+const pickCity=g=>{st.city=st.city==g.dataset.city?"":g.dataset.city;render()};
+$("map").addEventListener("click",ev=>{const g=ev.target.closest(".city");if(g)pickCity(g)});
+$("map").addEventListener("keydown",ev=>{const g=ev.target.closest(".city");if(g&&(ev.key=="Enter"||ev.key==" ")){ev.preventDefault();pickCity(g)}});
+$("track").addEventListener("click",ev=>{const b=ev.target.closest("[data-go]");if(b)go(b.dataset.go)});
+$("next").addEventListener("click",()=>go($("next").dataset.go));
+$("when").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.when=b.dataset.v;render()});
+$("fCall").addEventListener("change",ev=>{st.call=ev.target.checked;render()});
+$("active").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const k=b.dataset.k;st[k]=k=="call"?false:"";if(k=="q")$("q").value="";render()});
+$("reset").addEventListener("click",()=>{Object.assign(st,{q:"",area:"",when:"up",city:"",inst:"",disc:"",type:"",mod:"",call:false});$("q").value="";render()});
+$("list").addEventListener("click",ev=>{const b=ev.target.closest(".tags button");if(!b)return;
+ if(b.dataset.disc!=null)st.disc=b.dataset.disc;else{st.q=b.dataset.q;$("q").value=st.q}render();toList()});
+
+/* ---- Proponer evento ---- */
+const dlg=$("prop"),pf=$("pf");
+$("p_area").insertAdjacentHTML("beforeend",AREAS.map(a=>'<option>'+esc(a)+'</option>').join(""));
+$("p_ciudades").innerHTML=Object.keys(CITY).sort((a,b)=>a.localeCompare(b,"es")).map(c=>'<option value="'+esc(c)+'">').join("");
+let DB=null,UID=null,myUnsub=null,canSave=null;
+const capsP=(async()=>{try{const [db,user]=await Promise.all([window.claude?.use?.("db"),window.claude?.use?.("user")]);DB=db||null;UID=user?await user.id():null}catch(e){DB=null}})();
+const EST={pendiente:"⏳ En revisión",aprobada:"✓ Agregada",rechazada:"✕ No agregada"};
+function watchMine(){
+ if(myUnsub||!DB||!UID)return;
+ try{myUnsub=DB.doc("propuestas/"+UID).onSnapshot(s=>{const it=s.exists?(s.data().items||{}):{};const rows=Object.entries(it).sort((a,b)=>(b[1].enviado||"").localeCompare(a[1].enviado||""));
+  $("mine").hidden=!rows.length;
+  const ul=$("mineL");ul.textContent="";for(const[,v]of rows){const li=document.createElement("li");const a=document.createElement("span");a.textContent=String(v.titulo||"");const b=document.createElement("span");b.className="est";b.textContent=(EST[v.estado]||EST.pendiente)+(v.motivo?" · "+v.motivo:"");li.append(a,b);ul.append(li)}},()=>{})}catch(e){}
+}
+function openProp(){pf.reset();$("pmsg").hidden=true;pf.querySelectorAll(".touched").forEach(x=>x.classList.remove("touched"));$("psend").disabled=false;
+ try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}
+ capsP.then(watchMine);setTimeout(()=>$("p_titulo").focus(),30)}
+function closeProp(){try{dlg.close()}catch(e){dlg.removeAttribute("open")}if(location.hash=="#proponer")history.replaceState(null,"",location.pathname+location.search)}
+document.addEventListener("click",ev=>{if(ev.target.closest("[data-prop]"))openProp()});
+$("pclose").addEventListener("click",closeProp);$("pcancel").addEventListener("click",closeProp);
+dlg.addEventListener("click",ev=>{if(ev.target===dlg)closeProp()});
+pf.addEventListener("blur",ev=>{if(ev.target.matches("input,select"))ev.target.classList.add("touched")},true);
+function msg(kind,html){const m=$("pmsg");m.className=kind;m.innerHTML=html;m.hidden=false;m.scrollIntoView({block:"nearest",behavior:"smooth"})}
+function summary(d){return["Nombre: "+d.titulo,"Rama: "+d.area+(d.disciplina?" · "+d.disciplina:""),"Tipo: "+d.tipo+" · "+d.modalidad,"Organiza: "+d.institucion,"Ciudad: "+d.ciudad,"Fechas: "+d.inicio+(d.fin?" a "+d.fin:""),"Enlace: "+d.url,d.temas.length?"Temas: "+d.temas.join(", "):"",d.convocatoria?"Convocatoria: "+d.convocatoria+(d.cierre?" (cierra "+d.cierre+")":""):"",d.contacto?"Contacto: "+d.contacto:""].filter(Boolean).join("\n")}
+const CONTACTO="svargasd@unal.edu.co";
+function fallback(d,why){
+ const mail="mailto:"+CONTACTO+"?subject="+encodeURIComponent("Propuesta de evento: "+d.titulo)+"&body="+encodeURIComponent(summary(d));
+  msg(window.claude?"err":"ok",esc(why)+' Envía estos datos a <b>'+CONTACTO+'</b>:<pre id="psum"></pre><div class="pact" style="justify-content:flex-start"><a class="propb" id="pmail" style="max-width:220px;display:inline-grid;place-items:center;text-decoration:none" href="'+esc(mail)+'" target="_blank" rel="noopener">Abrir correo</a><button type="button" class="propb" id="pcopy" style="max-width:220px">Copiar datos</button></div>');
+ $("psum").textContent=summary(d);
+ $("pcopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(summary(d));$("pcopy").textContent="Copiado ✓"}catch(e){$("pcopy").textContent="Selecciona el texto y cópialo"}});
+}
+pf.addEventListener("submit",async ev=>{ev.preventDefault();
+ pf.querySelectorAll("input,select").forEach(x=>x.classList.add("touched"));
+ if(!pf.checkValidity()){msg("err","Revisa los campos marcados en rojo: faltan datos obligatorios o el enlace no empieza por https://.");pf.querySelector(":invalid")?.focus();return}
+ const f=Object.fromEntries(new FormData(pf));const tr=s=>String(s||"").trim();
+ const d={titulo:tr(f.titulo),area:tr(f.area),disciplina:tr(f.disciplina),tipo:tr(f.tipo),modalidad:tr(f.modalidad),institucion:tr(f.institucion),ciudad:tr(f.ciudad),url:tr(f.url),inicio:tr(f.inicio),fin:tr(f.fin),temas:tr(f.temas).split(",").map(s=>s.trim()).filter(Boolean).slice(0,6),convocatoria:tr(f.convocatoria),cierre:tr(f.cierre),contacto:tr(f.contacto)};
+ if(d.fin&&d.fin<d.inicio){msg("err","La fecha de cierre del evento es anterior a la de inicio.");$("p_fin").focus();return}
+ if(pd(d.fin||d.inicio)<today){msg("err","El evento ya pasó. Solo recibimos eventos próximos o en curso.");return}
+ $("psend").disabled=true;$("psend").textContent="Enviando…";
+ await Promise.race([capsP,new Promise(r=>setTimeout(r,8000))]);
+ if(!DB||!UID){$("psend").disabled=false;$("psend").textContent="Enviar propuesta";fallback(d,window.claude?"Desde tu cuenta no se pueden guardar propuestas en esta página.":"Gracias por tu propuesta.");return}
+ const id="p"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ const item=Object.assign({},d,{estado:"pendiente",enviado:new Date().toISOString()});
+ const ref=DB.doc("propuestas/"+UID);
+ try{
+  const s=await ref.get();
+  if(s.exists)await ref.update({items:{[id]:item}});else await ref.set({items:{[id]:item}});
+  msg("ok","<b>¡Gracias!</b> Recibimos tu propuesta. La revisamos en las próximas 24 horas; puedes ver su estado aquí abajo.");
+  pf.reset();pf.querySelectorAll(".touched").forEach(x=>x.classList.remove("touched"));watchMine();
+ }catch(e){const c=e&&e.code;
+  fallback(d,c=="invalid_argument"?"Tu acceso a esta página no permite enviar propuestas.":c=="quota_exceeded"?"El buzón de propuestas está lleno por ahora.":"No se pudo guardar la propuesta en este momento.")}
+ $("psend").disabled=false;$("psend").textContent="Enviar propuesta";
+});
+if(!window.claude)$("pnote").textContent="Al enviar se abre tu correo con los datos listos para mandarlos a quien administra la página. No se publica nada hasta revisarla.";
+if(location.hash=="#proponer")openProp();
+window.addEventListener("hashchange",()=>{if(location.hash=="#proponer")openProp()});
+
+drawMapBase();
+fetch("data/eventos.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ EV=Array.isArray(d.eventos)?d.eventos:[];
+ const u=pd(d.actualizado);$("sUpd").textContent=u?u.getDate()+" "+MES[u.getMonth()]:"–";
+ fill();renderNext();render();
+}).catch(()=>{$("list").innerHTML='<div class="empty">No se pudieron cargar los eventos. Recarga la página en un momento.</div>'});
+}
+</script>
+</body>
+</html>
