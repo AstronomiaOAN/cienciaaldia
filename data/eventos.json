@@ -711,6 +711,52 @@
    "cierre": "",
    "url": "https://accefyn.com/microsites/nodos/astroco/cocoa-2026/",
    "agregado": "2026-12-17"
+  },
+  {
+   "id": "simposio-mem-2027",
+   "titulo": "XVII Simposio de Matemática y Educación Matemática · Simposio MEM 2027",
+   "tipo": "Simposio",
+   "area": "Matemáticas",
+   "disciplina": "Matemáticas y educación matemática",
+   "temas": [
+    "matemática asistida por computador",
+    "educación matemática",
+    "competiciones matemáticas",
+    "matemáticas"
+   ],
+   "institucion": "Universidad Antonio Nariño",
+   "ciudad": "Bogotá",
+   "inicio": "2027-02-18",
+   "fin": "2027-02-20",
+   "fechaTexto": "",
+   "modalidad": "Híbrida",
+   "convocatoria": "Convocatoria de resúmenes abierta (incluye XVI Congreso Internacional de Matemática asistida por Computador)",
+   "cierre": "",
+   "url": "https://indico.uan.edu.co/event/9/",
+   "agregado": "2026-12-17"
+  },
+  {
+   "id": "pogo-27-2027",
+   "titulo": "POGO-27 · Reunión científica de la Asociación para la Observación Global de los Océanos",
+   "tipo": "Encuentro",
+   "area": "Ciencias de la Tierra",
+   "disciplina": "Oceanografía",
+   "temas": [
+    "observación oceánica",
+    "oceanografía",
+    "desarrollo de capacidades",
+    "océano global"
+   ],
+   "institucion": "POGO · Invemar",
+   "ciudad": "Santa Marta",
+   "inicio": "2027-02-22",
+   "fin": "2027-02-26",
+   "fechaTexto": "",
+   "modalidad": "Presencial",
+   "convocatoria": "Confirmación de inscripción para preinscritos (cupo limitado)",
+   "cierre": "2027-01-17",
+   "url": "https://pogo-ocean.org/about/pogo-meeting/pogo-27/",
+   "agregado": "2026-12-17"
   }
  ]
 }
