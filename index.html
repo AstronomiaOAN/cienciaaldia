@@ -53,6 +53,10 @@ header h1{font-size:clamp(34px,5.6vw,58px);font-weight:900;letter-spacing:-.015e
 #map{width:100%;max-height:520px;display:block}
 #map .land{fill:rgba(255,255,255,.07);stroke:rgba(252,209,22,.55);stroke-width:1.4;stroke-linejoin:round}
 #map .grid line{stroke:rgba(255,255,255,.06)}
+#map .inset rect{fill:#0b2a5b;stroke:rgba(252,209,22,.55);stroke-width:1.2;stroke-dasharray:4 3}
+#map .inset text{fill:#c9d4ec;font:600 9px "Red Hat Text",sans-serif}
+#map .inset text.t{fill:#fcd116;font-weight:700}
+#map .land.isle{fill:rgba(255,255,255,.18)}
 #map .city{cursor:pointer}
 #map .city circle.halo{fill:var(--sun);opacity:.18}
 #map .city circle.dot{fill:var(--sun);stroke:#0b2a5b;stroke-width:2}
@@ -98,7 +102,6 @@ header h1{font-size:clamp(34px,5.6vw,58px);font-weight:900;letter-spacing:-.015e
     <div><strong id="sUp">–</strong>próximos eventos</div>
     <div class="hot"><strong id="sCall">–</strong>convocatorias abiertas</div>
     <div><strong id="sCity">–</strong>ciudades sede</div>
-    <div><strong id="sUpd">–</strong>actualizado</div>
    </div>
    <button type="button" class="next" id="next" hidden></button>
   </div>
@@ -339,9 +342,14 @@ const COL={"Matemáticas":"var(--b0);--k:var(--k0)","Física":"var(--b1);--k:var
 const SW=a=>"var(--b"+AREAS0.indexOf(a)+")";
 const AREAS=Object.keys(COL),AREAS0=AREAS;
 const icon=(a,cls="i")=>'<svg class="'+cls+'" viewBox="0 0 24 24" aria-hidden="true">'+(IC[a]||'<circle cx="12" cy="12" r="6"/>')+'</svg>';
-const CITY={"Bogotá":[-74.08,4.61],"Medellín":[-75.57,6.25],"Cali":[-76.53,3.45],"Barranquilla":[-74.8,10.96],"Cartagena":[-75.51,10.39],"Santa Marta":[-74.2,11.24],"Bucaramanga":[-73.12,7.12],"Cúcuta":[-72.5,7.89],"Pereira":[-75.69,4.81],"Manizales":[-75.51,5.07],"Armenia":[-75.68,4.53],"Ibagué":[-75.23,4.44],"Tunja":[-73.36,5.53],"Villavicencio":[-73.63,4.14],"Neiva":[-75.28,2.93],"Popayán":[-76.61,2.44],"Pasto":[-77.28,1.21],"Florencia":[-75.61,1.61],"Montería":[-75.88,8.75],"Sincelejo":[-75.4,9.3],"Valledupar":[-73.25,10.46],"La Paz (Cesar)":[-73.17,10.39],"Riohacha":[-72.91,11.54],"Quibdó":[-76.65,5.69],"Yopal":[-72.4,5.34],"Leticia":[-69.94,-4.21],"San Andrés":[-81.7,12.58],"Rionegro":[-75.37,6.15],"Palmira":[-76.3,3.53],"Duitama":[-73.03,5.83],"Sogamoso":[-72.93,5.71],"Girardot":[-74.8,4.3],"Buenaventura":[-77.07,3.88],"Tumaco":[-78.79,1.8],"Mocoa":[-76.65,1.15],"San José del Guaviare":[-72.64,2.57],"Arauca":[-70.76,7.08],"Puerto Carreño":[-67.49,6.19],"Inírida":[-67.92,3.87],"Mitú":[-70.23,1.25]};
+const CITY={"Bogotá":[-74.08,4.61],"Medellín":[-75.57,6.25],"Cali":[-76.53,3.45],"Barranquilla":[-74.8,10.96],"Cartagena":[-75.51,10.39],"Santa Marta":[-74.2,11.24],"Bucaramanga":[-73.12,7.12],"Cúcuta":[-72.5,7.89],"Pereira":[-75.69,4.81],"Manizales":[-75.51,5.07],"Armenia":[-75.68,4.53],"Ibagué":[-75.23,4.44],"Tunja":[-73.36,5.53],"Villavicencio":[-73.63,4.14],"Neiva":[-75.28,2.93],"Popayán":[-76.61,2.44],"Pasto":[-77.28,1.21],"Florencia":[-75.61,1.61],"Montería":[-75.88,8.75],"Sincelejo":[-75.4,9.3],"Valledupar":[-73.25,10.46],"La Paz (Cesar)":[-73.17,10.39],"Riohacha":[-72.91,11.54],"Quibdó":[-76.65,5.69],"Yopal":[-72.4,5.34],"Leticia":[-69.94,-4.21],"San Andrés":[-81.7,12.58],"Rionegro":[-75.37,6.15],"Palmira":[-76.3,3.53],"Duitama":[-73.03,5.83],"Sogamoso":[-72.93,5.71],"Girardot":[-74.8,4.3],"Buenaventura":[-77.07,3.88],"Tumaco":[-78.79,1.8],"Mocoa":[-76.65,1.15],"San José del Guaviare":[-72.64,2.57],"Arauca":[-70.76,7.08],"Puerto Carreño":[-67.49,6.19],"Inírida":[-67.92,3.87],"Mitú":[-70.23,1.25],"Providencia":[-81.37,13.36]};
 const OUT=[[-71.7,12.4],[-71.1,11.9],[-72.2,11.1],[-72.5,10.5],[-73,9.3],[-72.8,8.5],[-72.4,8],[-72.3,7.4],[-71.2,7],[-70.1,7],[-69.4,6.1],[-67.8,6.2],[-67.4,5.5],[-67.8,4.5],[-67.8,2.8],[-67.2,2.3],[-67.1,1.2],[-67.6,0.9],[-69.5,0.8],[-70,0.6],[-70,-0.2],[-69.6,-0.6],[-69.4,-1.2],[-69.9,-4.2],[-70.7,-3.8],[-70.3,-2.6],[-71.5,-2.3],[-72.9,-2.4],[-73.7,-1.3],[-75.2,-0.1],[-77,0.4],[-78.8,1.4],[-78.4,2.6],[-77.3,3.9],[-77.4,5.5],[-77.3,6.6],[-77.9,7.2],[-77.2,8.6],[-76.8,8.1],[-76.2,9.3],[-75.6,10.4],[-74.8,11],[-74.2,11.3],[-73.3,11.3],[-72.2,11.9]];
-const P=(lon,lat)=>[((lon+79.4)*29.5).toFixed(1),((12.8-lat)*29.5).toFixed(1)];
+const PM=(lon,lat)=>[((lon+79.4)*29.5).toFixed(1),((12.8-lat)*29.5).toFixed(1)];
+const ISL=lon=>lon<-80.2;
+const PI=(lon,lat)=>[(14+(lon+81.82)*100).toFixed(1),(14+(13.45-lat)*58).toFixed(1)];
+const P=(lon,lat)=>ISL(lon)?PI(lon,lat):PM(lon,lat);
+const SANANDRES=[[-81.735,12.605],[-81.695,12.6],[-81.68,12.545],[-81.705,12.485],[-81.735,12.53]];
+const PROVIDENCIA=[[-81.385,13.405],[-81.35,13.39],[-81.345,13.35],[-81.37,13.315],[-81.4,13.355]];
 const MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const MESL=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
 const $=id=>document.getElementById(id);
@@ -393,13 +401,19 @@ function match(e,skip){
 function drawMapBase(){
  let g='<g class="grid">';for(let lon=-78;lon<=-66;lon+=2){const[x]=P(lon,0);g+='<line x1="'+x+'" y1="0" x2="'+x+'" y2="510"/>'}
  for(let lat=-4;lat<=12;lat+=2){const[,y]=P(0,lat);g+='<line x1="0" y1="'+y+'" x2="380" y2="'+y+'"/>'}g+='</g>';
- $("map").innerHTML=g+'<path class="land" d="M'+OUT.map(p=>P(...p).join(",")).join("L")+'Z"/><g id="cities"></g>';
+ const poly=pts=>'<path class="land" d="M'+pts.map(p=>P(...p).join(",")).join("L")+'Z"/>';
+ const isle=(pts,k)=>{const xy=pts.map(p=>P(...p).map(Number));const cx=xy.reduce((s,q)=>s+q[0],0)/xy.length,cy=xy.reduce((s,q)=>s+q[1],0)/xy.length;
+  return '<path class="land isle" d="M'+xy.map(([x,y])=>(cx+(x-cx)*k).toFixed(1)+','+(cy+(y-cy)*k).toFixed(1)).join("L")+'Z"/>'};
+ const inset='<g class="inset"><rect x="4" y="4" width="86" height="104" rx="8"/>'+isle(PROVIDENCIA,3.2)+isle(SANANDRES,3.2)
+  +'<text x="59" y="40" text-anchor="middle">Providencia</text><text x="33" y="86" text-anchor="middle">San Andrés</text>'
+  +'<text class="t" x="47" y="100" text-anchor="middle">Archipiélago</text></g>';
+ $("map").innerHTML=g+poly(OUT)+inset+'<g id="cities"></g>';
 }
 function renderMap(){
  const base=EV.filter(e=>match(e,"city"));const by={};
  for(const e of base){const c=coord(e);if(!c)continue;(by[e.ciudad]=by[e.ciudad]||{c,n:0}).n++}
  const list=Object.entries(by).sort((a,b)=>b[1].n-a[1].n);
- $("cities").innerHTML=list.map(([name,{c,n}])=>{const[x,y]=P(...c);const r=7+Math.sqrt(n)*4;const left=+x>270;
+ $("cities").innerHTML=list.map(([name,{c,n}])=>{const[x,y]=P(...c);const r=7+Math.sqrt(n)*4;const left=+x>270||["Armenia","Pereira","Manizales","Ibagué","Rionegro"].includes(name);
   return '<g class="city'+(st.city==name?' on':st.city?' dim':'')+'" tabindex="0" role="button" data-city="'+esc(name)+'" aria-label="'+esc(name)+': '+n+' eventos"><circle class="halo" cx="'+x+'" cy="'+y+'" r="'+(r+7)+'"/><circle class="dot" cx="'+x+'" cy="'+y+'" r="'+r+'"/><text class="n" x="'+x+'" y="'+y+'">'+n+'</text><text x="'+(left?+x-r-5:+x+r+5)+'" y="'+(+y+4)+'"'+(left?' text-anchor="end"':'')+'>'+esc(name)+'</text></g>'}).join("");
 }
 function renderBranches(){
@@ -565,7 +579,6 @@ window.addEventListener("hashchange",()=>{if(location.hash=="#proponer")openProp
 drawMapBase();
 fetch("data/eventos.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
  EV=Array.isArray(d.eventos)?d.eventos:[];
- const u=pd(d.actualizado);$("sUpd").textContent=u?u.getDate()+" "+MES[u.getMonth()]:"–";
  fill();renderNext();render();
 }).catch(()=>{$("list").innerHTML='<div class="empty">No se pudieron cargar los eventos. Recarga la página en un momento.</div>'});
 }
