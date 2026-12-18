@@ -137,6 +137,9 @@ dialog#pdlg::backdrop{background:rgba(13,24,56,.6)}
 @media(max-width:760px){.mapw{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="hero" aria-label="Portada">
+ <nav class="wrap topnav" aria-label="Secciones">
+  <a href="#agenda">Agenda</a><a href="#oportunidades">Becas y premios</a><a href="#cielo">Cielo</a><a href="#noticias">Noticias</a><a href="#tuciudad">Tu ciudad</a><a href="#directorio">Dónde aprender</a><a href="#colegios">Colegios</a><a href="#cientificos">Científicos</a><a href="#suscribete" class="hl">Suscríbete</a>
+ </nav>
  <div class="wrap hgrid">
   <div class="hleft">
    <div class="brand">
@@ -184,6 +187,7 @@ dialog#pdlg::backdrop{background:rgba(13,24,56,.6)}
 .chips button b{color:var(--mute);font-weight:600}
 @media(max-width:600px){.tabs{overflow-x:auto;max-width:100%}}
 </style>
+<div class="agwrap">
 <div class="tools">
  <div class="wrap">
   <div class="search">
@@ -241,7 +245,7 @@ main.wrap{padding:64px 20px 60px}
 .acts .on{background:var(--hl);border-color:var(--hl);color:#111}
 .none{padding:40px 0;color:var(--mute);text-align:center}
 </style>
-<main class="wrap lay">
+<main class="wrap lay" id="agenda">
  <details class="fside" id="fside" open>
   <summary>Filtros <span id="fcount"></span></summary>
   <div class="fbox">
@@ -260,6 +264,7 @@ main.wrap{padding:64px 20px 60px}
   <div id="out"></div>
  </div>
 </main>
+</div>
 
 <style>
 .cal{margin-top:14px}
@@ -412,7 +417,157 @@ body[data-bg=papel] .hprop:hover{color:#fff}
 .fmain .evs{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
 @media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr);gap:16px}.fside{position:static;max-height:none}.fside summary{display:block}.fbox{padding-top:0}}
 @media(max-width:640px){.tools{position:static!important}}
+
+.topnav{display:flex;flex-wrap:wrap;gap:4px 6px;padding-top:0;padding-bottom:22px;margin-top:-24px}
+.topnav a{color:var(--h-mute);text-decoration:none;font:700 14.5px "Public Sans",sans-serif;padding:8px 12px;border-radius:999px}
+.topnav a:hover{background:var(--h-card);color:var(--h-fg)}
+.topnav a.hl{background:var(--h-acc);color:#13285c}
+.xsec{padding-top:64px;padding-bottom:8px;scroll-margin-top:10px}
+.xhead{margin-bottom:22px;max-width:760px}
+.xhead h2{font:900 clamp(28px,3.4vw,40px)/1.1 "Public Sans",sans-serif;letter-spacing:-.03em;color:#13285c}
+.xhead p{color:#4b5878;font-size:17px;margin:8px 0 0}
+.opgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.op{background:#fbf7ee;border:1px solid #e4dccb;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.op h3{font:800 19px/1.25 "Public Sans",sans-serif;color:#13285c;letter-spacing:-.01em}
+.op p{margin:0;color:#4b5878;font-size:15px}
+.op .opmeta{font-weight:600}
+.op .opdate b{color:#13285c}
+.optop{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.optipo{background:#13285c;color:#fff;font:800 12px "Public Sans",sans-serif;padding:4px 9px;border-radius:6px}
+.st{font:800 12px "Public Sans",sans-serif;padding:4px 9px;border-radius:6px}
+.st.on{background:#008a17;color:#fff}.st.soon{background:#ffd23f;color:#13285c}.st.off{background:#d9dce6;color:#4b5878}.st.tbd{background:#efe7d6;color:#13285c}
+.oplink{margin-top:auto;padding-top:6px}
+.oplink a,.pl a,.sc a,.sky .src a{font-weight:800;color:#13285c}
+.moons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.moon{background:#13285c;color:#fff;border-radius:16px;padding:16px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.moon .mi{font-size:38px;line-height:1}
+.moon b{font:800 15px "Public Sans",sans-serif}
+.moon span:last-child{color:#c9d2ea;font-size:14px}
+.skylist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:12px}
+.sky{display:flex;gap:16px;background:#fbf7ee;border:1px solid #e4dccb;border-radius:16px;padding:16px 18px}
+.skyd{flex:none;width:62px;height:62px;border-radius:12px;background:#13285c;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.sky.t-Eclipse .skyd{background:#6a4ce2}.sky.t-Meteoros .skyd{background:#ee7fac;color:#2a0616}.sky.t-Estaciones .skyd{background:#f2a600;color:#1f1500}
+.skyd b{font:900 26px/1 "Public Sans",sans-serif}.skyd span{font-size:12px;text-transform:uppercase}
+.skyk{font:700 13px "Public Sans",sans-serif;color:#4b5878}
+.sky h3{font:800 18px/1.25 "Public Sans",sans-serif;color:#13285c;margin:2px 0 4px}
+.sky p{margin:0;color:#4b5878;font-size:15px}
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.nw{background:#fff;border:1px solid #e4dccb;border-radius:16px;padding:18px 20px}
+.nw.big{grid-column:span 2;background:#13285c;color:#fff;border:0;display:flex;flex-direction:column;justify-content:flex-end;min-height:200px}
+.nwd{font:700 13px "Public Sans",sans-serif;color:#d81e2c}
+.nw.big .nwd{color:#ffd23f}
+.nw h3{font:800 19px/1.25 "Public Sans",sans-serif;margin:6px 0}
+.nw.big h3{font-size:clamp(22px,2.6vw,32px);letter-spacing:-.02em}
+.nw h3 a{color:inherit;text-decoration:none}.nw h3 a:hover{text-decoration:underline}
+.nw p{margin:0;color:#4b5878;font-size:15px}.nw.big p{color:#c9d2ea;font-size:17px}
+.tcsel{display:inline-flex;flex-direction:column;gap:6px;margin-bottom:16px;font:800 13px "Public Sans",sans-serif;color:#4b5878}
+.tcsel select{min-height:46px;min-width:240px;border:1.5px solid #13285c;border-radius:10px;background:#fff;color:#13285c;font:600 16px "Public Sans",sans-serif;padding:0 12px}
+.tcstats{display:flex;gap:40px;flex-wrap:wrap;margin-bottom:18px}
+.tcstats b{display:block;font:900 44px/1 "Public Sans",sans-serif;color:#13285c;letter-spacing:-.04em}
+.tcstats span{color:#4b5878}
+.tccols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.tccols h3,.dcols h3,.subbox h3{font:800 20px "Public Sans",sans-serif;color:#13285c;margin-bottom:10px}
+.tcev{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tcev li{background:#fbf7ee;border:1px solid #e4dccb;border-left:6px solid var(--c);border-radius:10px;padding:10px 14px;display:flex;flex-direction:column}
+.tcev a{font-weight:800;color:#13285c;text-decoration:none}.tcev a:hover{text-decoration:underline}
+.tcev span{color:#4b5878;font-size:14px}
+.tccols .pl{margin-bottom:10px}
+.dfil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.dfil button{border:1.5px solid #13285c;background:#fff;color:#13285c;border-radius:999px;padding:8px 14px;font:700 14px "Public Sans",sans-serif;cursor:pointer}
+.dfil button[aria-pressed=true]{background:#13285c;color:#fff}
+.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.pl{display:flex;gap:14px;background:#fbf7ee;border:1px solid #e4dccb;border-radius:16px;padding:16px}
+.plic{flex:none;width:50px;height:50px;border-radius:12px;background:var(--c);color:var(--k);display:grid;place-items:center}
+.plic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.plt{font:700 12.5px "Public Sans",sans-serif;color:#4b5878;text-transform:uppercase;letter-spacing:.03em}
+.pl h3{font:800 18px/1.25 "Public Sans",sans-serif;color:#13285c;margin:2px 0 4px}
+.pl p{margin:0 0 6px;color:#4b5878;font-size:15px}
+.dcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.dlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dlist li{background:#fff;border:1px solid #e4dccb;border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;gap:3px}
+.dlist b{color:#13285c}.dlist b a{color:#13285c}.dlist span{color:#4b5878;font-size:14.5px}
+.sci{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.sc{display:flex;gap:16px;background:#fbf7ee;border:1px solid #e4dccb;border-radius:16px;padding:18px}
+.scav{flex:none;width:58px;height:58px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:900 20px "Public Sans",sans-serif}
+.sc h3{font:800 19px "Public Sans",sans-serif;color:#13285c}
+.scy{font:700 13px "Public Sans",sans-serif;color:#4b5878}
+.sc p{margin:6px 0;color:#4b5878;font-size:15px}
+.subgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.subbox{background:#13285c;color:#fff;border-radius:18px;padding:22px 24px}
+.subbox h3{color:#ffd23f}.subbox p{color:#c9d2ea;margin:0 0 14px}
+.subbox .tcsel{color:#c9d2ea;display:flex}
+.subbox .pbtn{background:#ffd23f;color:#13285c}
+.nlform{display:flex;flex-wrap:wrap;gap:10px}
+.nlform input[type=email],.nlform select{flex:1 1 200px;min-height:48px;border:0;border-radius:10px;padding:0 14px;font:500 16px "Public Sans",sans-serif;color:#13285c}
+.nlmsg{flex-basis:100%;margin:0;min-height:1.2em;color:#fff}.nlmsg a{color:#ffd23f}
+dialog#ficha{width:min(640px,calc(100% - 24px));border:0;border-radius:20px;padding:0;background:transparent}
+dialog#ficha::backdrop{background:rgba(13,24,56,.6)}
+.fichahead{display:flex;justify-content:flex-end}
+.fichahead .px{background:#fff;border-radius:50%;margin-bottom:8px}
+#fbody .ev{margin:0}
+@media(max-width:900px){.news{grid-template-columns:minmax(0,1fr)}.nw.big{grid-column:auto;grid-row:auto}.tccols,.dcols,.subgrid{grid-template-columns:minmax(0,1fr)}.moons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#fbody [data-ficha]{display:none}
+@media(max-width:700px){.topnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.topnav a{white-space:nowrap;flex:none}}
 </style>
+
+<section class="xsec wrap" id="oportunidades" aria-labelledby="opT">
+ <div class="xhead"><h2 id="opT">Becas, premios y convocatorias</h2><p>Oportunidades para estudiar, investigar y ser reconocido. Revisa siempre las condiciones en el sitio oficial.</p></div>
+ <div class="opgrid" id="opgrid"><p class="empty-s">Cargando…</p></div>
+</section>
+<section class="xsec wrap" id="cielo" aria-labelledby="ciT">
+ <div class="xhead"><h2 id="ciT">El cielo desde Colombia</h2><p>Fases de la Luna, eclipses y lluvias de meteoros. Las fases son aproximadas (±1 día).</p></div>
+ <div class="moons" id="moons"></div>
+ <div class="skylist" id="skylist"></div>
+</section>
+<section class="xsec wrap" id="noticias" aria-labelledby="noT">
+ <div class="xhead"><h2 id="noT">Noticias de la ciencia en Colombia</h2><p>Titulares recientes, con enlace a la fuente original.</p></div>
+ <div class="news" id="news"></div>
+</section>
+<section class="xsec wrap" id="tuciudad" aria-labelledby="tcT">
+ <div class="xhead"><h2 id="tcT">Ciencia en tu ciudad</h2><p>Elige una ciudad y mira sus próximos eventos y los lugares para aprender ciencia.</p></div>
+ <label class="tcsel"><span>Ciudad</span><select id="tcity"></select></label>
+ <div class="tcout" id="tcout"></div>
+</section>
+<section class="xsec wrap" id="directorio" aria-labelledby="diT">
+ <div class="xhead"><h2 id="diT">Dónde aprender y estudiar ciencia</h2><p>Planetarios, observatorios, museos, jardines botánicos, institutos, sociedades científicas y posgrados.</p></div>
+ <div class="dfil" id="dfil"></div>
+ <div class="places" id="places"></div>
+ <div class="dcols">
+  <div><h3>Sociedades y academias</h3><ul class="dlist" id="socs"></ul></div>
+  <div><h3>Estudiar un posgrado o hacer tu tesis</h3><ul class="dlist" id="study"></ul></div>
+ </div>
+</section>
+<section class="xsec wrap" id="colegios" aria-labelledby="coT">
+ <div class="xhead"><h2 id="coT">Para colegios</h2><p>Olimpiadas y competencias de ciencias para estudiantes de primaria y bachillerato.</p></div>
+ <div class="opgrid" id="cols"></div>
+</section>
+<section class="xsec wrap" id="cientificos" aria-labelledby="ccT">
+ <div class="xhead"><h2 id="ccT">Científicos colombianos</h2><p>Personas que marcaron la ciencia del país.</p></div>
+ <div class="sci" id="sci"></div>
+</section>
+<section class="xsec wrap" id="suscribete" aria-labelledby="suT">
+ <div class="xhead"><h2 id="suT">Lleva la agenda contigo</h2><p>Agrega los eventos a tu calendario o recibe el resumen semanal por correo.</p></div>
+ <div class="subgrid">
+  <div class="subbox">
+   <h3>Calendario</h3>
+   <p>Descarga los próximos eventos en un archivo que puedes abrir en Google Calendar, Outlook o el calendario del celular.</p>
+   <label class="tcsel"><span>Rama</span><select id="icsarea"><option value="">Todas las ramas</option></select></label>
+   <button type="button" class="pbtn" id="icsbtn">Descargar calendario (.ics)</button>
+  </div>
+  <div class="subbox">
+   <h3>Boletín semanal</h3>
+   <p>Cada lunes, los eventos y las convocatorias nuevas en tu correo.</p>
+   <form id="nlform" class="nlform" novalidate>
+    <input type="email" id="nlmail" placeholder="tu correo" aria-label="Tu correo" required>
+    <select id="nlarea" aria-label="Rama de interés"><option value="">Todas las ramas</option></select>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="pbtn" id="nlbtn">Suscribirme</button>
+    <p class="nlmsg" id="nlmsg" role="status"></p>
+   </form>
+  </div>
+ </div>
+</section>
+<dialog id="ficha" aria-label="Ficha del evento"><div class="fichahead"><button type="button" id="fclose" class="px" aria-label="Cerrar">×</button></div><div id="fbody"></div></dialog>
 <section class="prop" id="proponer">
  <div class="wrap">
   <div><h2>¿Organizas un evento científico?</h2><p>Llena un formulario corto con los datos del evento. Lo revisamos y, si es un evento científico en Colombia, lo publicamos en la agenda.</p></div>
@@ -540,7 +695,7 @@ function card(e){
  +'<div class="acts"><button type="button" data-save="'+esc(e.id)+'" class="'+(saved.has(e.id)?'on':'')+'" aria-pressed="'+saved.has(e.id)+'">'+(saved.has(e.id)?'★ Guardado':'☆ Guardar')+'</button>'
  +(a&&!past?'<a href="'+esc(gcal(e))+'" target="_blank" rel="noopener">＋ Google Calendar</a>':'')
  +'<a href="https://wa.me/?text='+encodeURIComponent(e.titulo+" · "+range(e)+" · "+e.ciudad+" "+link(e))+'" target="_blank" rel="noopener">WhatsApp</a>'
- +'<button type="button" data-copy="'+esc(e.id)+'">Copiar enlace</button>'
+ +'<button type="button" data-ficha="'+esc(e.id)+'">Ver ficha</button><button type="button" data-copy="'+esc(e.id)+'">Copiar enlace</button>'
  +'<a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">Sitio oficial ↗</a></div></div></article>';
 }
 function renderFront(){
@@ -627,6 +782,87 @@ function syncSide(){
  const n=[st.city,st.inst,st.disc,st.tipo,st.mod,st.area,st.q].filter(Boolean).length+(st.call?1:0)+(st.t!="all"?1:0);
  $("fcount").textContent=n?"("+n+")":"";$("fclear").disabled=!n;
 }
+
+/* ===== Secciones extra ===== */
+let RX=null;
+const fdate=iso=>{const d=pd(iso);return d?d.getDate()+" "+MES[d.getMonth()]+" "+d.getFullYear():""};
+function extLink(u,t){return u?'<a href="'+esc(safeUrl(u))+'" target="_blank" rel="noopener">'+t+'</a>':''}
+function renderOps(){
+ const L=(RX.oportunidades||[]).slice().sort((a,b)=>{const x=pd(a.cierre),y=pd(b.cierre);return (x?+x:9e15)-(y?+y:9e15)});
+ $("opgrid").innerHTML=L.map(o=>{const c=pd(o.cierre),ab=pd(o.abre);let st="";
+  if(c){const n=days(c);st=n<0?'<span class="st off">Cerrada</span>':ab&&days(ab)>0?'<span class="st soon">Abre el '+esc(fdate(o.abre))+'</span>':'<span class="st on">Cierra en '+n+(n==1?' día':' días')+'</span>'}
+  else st='<span class="st tbd">Fechas por anunciar</span>';
+  return '<article class="op"><div class="optop"><span class="optipo">'+esc(o.tipo)+'</span>'+st+'</div><h3>'+esc(o.titulo)+'</h3>'
+  +'<p class="opmeta">'+esc(o.entidad)+(o.para?' · '+esc(o.para):'')+'</p>'
+  +(c?'<p class="opdate">Cierre: <b>'+esc(fdate(o.cierre))+'</b></p>':'')+(o.nota?'<p>'+esc(o.nota)+'</p>':'')
+  +'<div class="oplink">'+extLink(o.url,'Ver convocatoria ↗')+'</div></article>'}).join("");
+}
+function moonPhases(n){
+ const SYN=29.530588853,ref=Date.UTC(2000,0,6,18,14)/864e5,now=Date.now()/864e5;
+ let k=Math.floor((now-ref)/SYN);const out=[],N=["Luna nueva","Cuarto creciente","Luna llena","Cuarto menguante"],I=["🌑","🌓","🌕","🌗"];
+ while(out.length<n){for(let q=0;q<4;q++){const t=ref+(k+q/4)*SYN;if(t>=now-0.5&&out.length<n)out.push({d:new Date((t-5/24)*864e5),name:N[q],ic:I[q]})}k++}
+ return out;
+}
+function renderSky(){
+ $("moons").innerHTML=moonPhases(4).map(m=>'<div class="moon"><span class="mi" aria-hidden="true">'+m.ic+'</span><b>'+esc(m.name)+'</b><span>'+m.d.getUTCDate()+' '+MES[m.d.getUTCMonth()]+'</span></div>').join("");
+ const L=(RX.cielo||[]).filter(c=>{const d=pd(c.fecha);return d&&days(d)>=-1});
+ const T={"Meteoros":"☄","Eclipse":"◐","Estaciones":"☀"};
+ $("skylist").innerHTML=L.map(c=>{const d=pd(c.fecha),n=days(d);return '<article class="sky t-'+esc(c.tipo)+'"><div class="skyd"><b>'+d.getDate()+'</b><span>'+MES[d.getMonth()]+'</span></div><div><div class="skyk"><span aria-hidden="true">'+(T[c.tipo]||"✦")+'</span> '+esc(c.tipo)+' · '+(n<=0?'hoy':'en '+n+' días')+'</div><h3>'+esc(c.titulo)+'</h3><p>'+esc(c.detalle)+'</p>'+(c.url?'<p class="src">'+extLink(c.url,'Fuente ↗')+'</p>':'')+'</div></article>'}).join("")||'<p class="empty-s">No hay fenómenos próximos en la lista.</p>';
+}
+function renderNews(){
+ const L=(RX.noticias||[]).slice().sort((a,b)=>pd(b.fecha)-pd(a.fecha));
+ $("news").innerHTML=L.map((x,i)=>'<article class="nw'+(i==0?' big':'')+'"><span class="nwd">'+esc(fdate(x.fecha))+' · '+esc(x.fuente)+'</span><h3>'+extLink(x.url,esc(x.titulo))+'</h3><p>'+esc(x.resumen)+'</p></article>').join("");
+}
+function placeCard(p){return '<article class="pl" style="--c:'+(COL[p.rama]||"#13285c")+';--k:'+(INK[p.rama]||"#fff")+'"><div class="plic">'+(COL[p.rama]?icon(p.rama):"")+'</div><div><span class="plt">'+esc(p.tipo)+' · '+esc(p.ciudad)+'</span><h3>'+esc(p.nombre)+'</h3><p>'+esc(p.detalle)+'</p>'+extLink(p.url,'Sitio oficial ↗')+'</div></article>'}
+let dtype="";
+function renderDir(){
+ const P=RX.lugares||[],types=[...new Set(P.map(p=>p.tipo))];
+ $("dfil").innerHTML=['<button type="button" data-dt="" aria-pressed="'+(dtype=="")+'">Todos</button>'].concat(types.map(t=>'<button type="button" data-dt="'+esc(t)+'" aria-pressed="'+(dtype==t)+'">'+esc(t)+'</button>')).join("");
+ $("places").innerHTML=P.filter(p=>!dtype||p.tipo==dtype).map(placeCard).join("");
+ $("socs").innerHTML=(RX.sociedades||[]).map(x=>'<li><b>'+(x.url?extLink(x.url,esc(x.nombre)):esc(x.nombre))+'</b><span>'+esc(x.detalle)+'</span></li>').join("");
+ $("study").innerHTML=(RX.estudiar||[]).map(x=>'<li><b>'+extLink(x.url,esc(x.nombre))+'</b><span>'+esc(x.detalle)+'</span></li>').join("");
+}
+function renderCols(){
+ $("cols").innerHTML=(RX.colegios||[]).map(o=>'<article class="op"><div class="optop"><span class="optipo">Olimpiada</span></div><h3>'+esc(o.titulo)+'</h3><p>'+esc(o.detalle)+'</p><p class="opdate">'+esc(o.cuando)+'</p><div class="oplink">'+extLink(o.url,'Más información ↗')+'</div></article>').join("");
+}
+function renderSci(){
+ $("sci").innerHTML=(RX.cientificos||[]).map(c=>'<article class="sc" style="--c:'+(COL[c.rama]||"#13285c")+'"><div class="scav" aria-hidden="true">'+esc(c.nombre.split(" ").filter(w=>w.length>2).slice(0,2).map(w=>w[0]).join(""))+'</div><div><h3>'+esc(c.nombre)+'</h3><span class="scy">'+esc(c.años)+' · '+esc(c.rama)+'</span><p>'+esc(c.texto)+'</p>'+extLink(c.url,'Leer más ↗')+'</div></article>').join("");
+}
+function renderCity(){
+ const sel=$("tcity"),cs=[...new Set(EV.map(e=>e.ciudad).concat((RX&&RX.lugares||[]).map(p=>p.ciudad)))].filter(c=>c&&!/virtual|por confirmar/i.test(c)).sort((a,b)=>a.localeCompare(b,"es"));
+ if(!sel.options.length){sel.innerHTML=cs.map(c=>'<option>'+esc(c)+'</option>').join("");sel.value=cs.includes("Bogotá")?"Bogotá":cs[0]}
+ const c=sel.value,ev=EV.filter(e=>e.ciudad==c&&!isPast(e)).sort((a,b)=>(pd(a.inicio)||9e15)-(pd(b.inicio)||9e15)),pl=(RX&&RX.lugares||[]).filter(p=>p.ciudad==c);
+ $("tcout").innerHTML='<div class="tcstats"><div><b>'+ev.length+'</b><span>próximos eventos</span></div><div><b>'+ev.filter(callOpen).length+'</b><span>convocatorias abiertas</span></div><div><b>'+pl.length+'</b><span>lugares para visitar</span></div></div>'
+ +'<div class="tccols"><div><h3>Próximos eventos en '+esc(c)+'</h3>'+(ev.length?'<ul class="tcev">'+ev.map(e=>'<li style="--c:'+COL[e.area]+'"><a href="#'+esc(e.id)+'" data-ficha="'+esc(e.id)+'">'+esc(e.titulo)+'</a><span>'+esc(range(e))+' · '+esc(e.area)+'</span></li>').join("")+'</ul>':'<p class="empty-s">No hay eventos próximos registrados en esta ciudad.</p>')+'</div>'
+ +'<div><h3>Lugares para aprender ciencia</h3>'+(pl.length?pl.map(placeCard).join(""):'<p class="empty-s">Aún no tenemos lugares registrados en esta ciudad.</p>')+'</div></div>';
+}
+function openFicha(id){const e=EV.find(x=>x.id==id);if(!e)return;const D=$("ficha");$("fbody").innerHTML=card(e);try{history.replaceState(null,"","#"+id)}catch(er){}if(D.showModal&&!D.open)D.showModal()}
+function icsText(list){
+ const z=n=>String(n).padStart(2,"0"),dd=d=>d.getFullYear()+z(d.getMonth()+1)+z(d.getDate()),q=t=>String(t||"").replace(/\\/g,"\\\\").replace(/[,;]/g,m=>"\\"+m).replace(/\n/g,"\\n");
+ const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ciencia al dia//ES","CALSCALE:GREGORIAN","X-WR-CALNAME:Ciencia al día"];
+ const st=new Date(),stamp=st.getUTCFullYear()+z(st.getUTCMonth()+1)+z(st.getUTCDate())+"T"+z(st.getUTCHours())+z(st.getUTCMinutes())+"00Z";
+ list.forEach(e=>{const a=pd(e.inicio);if(!a)return;const b=pd(e.fin)||a,b1=new Date(b.getFullYear(),b.getMonth(),b.getDate()+1);
+  L.push("BEGIN:VEVENT","UID:"+e.id+"@cienciaaldia.co","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+dd(a),"DTEND;VALUE=DATE:"+dd(b1),"SUMMARY:"+q(e.titulo),"LOCATION:"+q(e.ciudad+", Colombia"),"DESCRIPTION:"+q(e.area+" · "+e.tipo+"\n"+e.institucion+"\n"+safeUrl(e.url)),"URL:"+safeUrl(e.url),"END:VEVENT")});
+ L.push("END:VCALENDAR");return L.join("\r\n");
+}
+function setupExtras(){
+ ["icsarea","nlarea"].forEach(id=>{$(id).innerHTML+=AREAS.map(a=>'<option>'+esc(a)+'</option>').join("")});
+ $("icsbtn").addEventListener("click",()=>{const a=$("icsarea").value,list=EV.filter(e=>!isPast(e)&&(!a||e.area==a));const blob=new Blob([icsText(list)],{type:"text/calendar"});const u=URL.createObjectURL(blob);const l=document.createElement("a");l.href=u;l.download="ciencia-al-dia"+(a?"-"+norm(a).replace(/\s+/g,"-"):"")+".ics";document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast(list.length+" eventos en el calendario")});
+ $("tcity").addEventListener("change",renderCity);
+ $("dfil").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;dtype=b.dataset.dt;renderDir()});
+ $("fclose").addEventListener("click",()=>$("ficha").close());
+ $("ficha").addEventListener("click",ev=>{if(ev.target===$("ficha"))$("ficha").close()});
+ document.addEventListener("click",ev=>{const f=ev.target.closest("[data-ficha]");if(f){ev.preventDefault();openFicha(f.dataset.ficha)}},true);
+ $("nlform").addEventListener("submit",async ev=>{ev.preventDefault();const m=$("nlmail").value.trim(),msg=$("nlmsg");
+  if(ev.target.elements._honey.value)return;
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){msg.textContent="Escribe un correo válido.";return}
+  $("nlbtn").disabled=true;msg.textContent="Enviando…";
+  try{const r=await fetch("https://formsubmit.co/ajax/svargasd@unal.edu.co",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({_subject:"Ciencia al día · Nueva suscripción al boletín",_template:"table",_captcha:"false","Correo":m,"Rama de interés":$("nlarea").value||"Todas"})});
+   const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==="false")throw 0;ev.target.reset();msg.textContent="¡Listo! Te escribiremos con el próximo boletín."}
+  catch(er){msg.innerHTML='No pudimos registrarte automáticamente. <a href="mailto:svargasd@unal.edu.co?subject='+encodeURIComponent("Suscripción al boletín de Ciencia al día")+'&body='+encodeURIComponent("Quiero recibir el boletín en: "+m)+'">Escríbenos aquí</a>.'}
+  finally{$("nlbtn").disabled=false}});
+}
+function renderExtras(){if(!RX)return;renderOps();renderSky();renderNews();renderDir();renderCols();renderSci();renderCity()}
 function fill(){const cs=[...new Set(EV.map(e=>e.ciudad))].sort((a,b)=>a.localeCompare(b,"es"));$("city").innerHTML='<option value="">Todas las ciudades</option>'+cs.map(c=>'<option>'+esc(c)+'</option>').join("")}
 function go(id){const e=EV.find(x=>x.id==id);if(!e)return;
  if(!match(e)||st.view!="list"){Object.assign(st,{t:isPast(e)?"past":"all",q:"",area:"",city:"",view:"list"});$("q").value="";$("city").value="";render()}
@@ -637,6 +873,7 @@ $("views").addEventListener("click",ev=>{const b=ev.target.closest("button");if(
 $("tiles").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.area=st.area==b.dataset.a?"":b.dataset.a;render()});
 let tm;$("q").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{st.q=$("q").value.trim();render()},180)});
 $("city").addEventListener("change",ev=>{st.city=ev.target.value;render()});
+setupExtras();
 $("fwhen").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.t=b.dataset.t;render()});
 [["fcity","city"],["finst","inst"],["fdisc","disc"],["ftipo","tipo"],["fmod","mod"]].forEach(([id,k])=>$(id).addEventListener("change",ev=>{st[k]=ev.target.value;if(k=="city")$("city").value=st.city;render()}));
 $("fcall").addEventListener("change",ev=>{st.call=ev.target.checked;render()});
@@ -654,7 +891,8 @@ document.addEventListener("keydown",ev=>{const ct=ev.target.closest&&ev.target.c
 
 fetch("data/eventos.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  EV=Array.isArray(d.eventos)?d.eventos:[];fill();fillSide();renderFront();render();
- const h=location.hash.slice(1);if(h&&EV.some(e=>e.id==h))setTimeout(()=>go(h),300);
+ renderCity();fetch("data/recursos.json",{cache:"no-store"}).then(r=>r.json()).then(x=>{RX=x;renderExtras()}).catch(()=>{});
+ const h=decodeURIComponent(location.hash.slice(1));if(h&&EV.some(e=>e.id==h))setTimeout(()=>{go(h);openFicha(h)},300);
 }).catch(()=>{$("out").innerHTML='<p class="none">No se pudieron cargar los eventos. Recarga la página en un momento.</p>'});
 }
 

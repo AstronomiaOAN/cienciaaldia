@@ -1,0 +1,402 @@
+{
+ "actualizado": "2026-12-18",
+ "oportunidades": [
+  {
+   "titulo": "COLFUTURO · Programa Crédito-Beca 2027",
+   "tipo": "Beca de posgrado",
+   "para": "Profesionales que harán maestría o doctorado en el exterior",
+   "entidad": "COLFUTURO",
+   "abre": "2027-01-04",
+   "cierre": "2027-03-04",
+   "nota": "Resultados previstos para el 18 de mayo de 2027. El Gobierno proyecta hasta 3.000 seleccionados.",
+   "url": "https://www.colfuturo.org/programas/credito-beca/convocatoria"
+  },
+  {
+   "titulo": "DAAD · Estancias de investigación en Alemania (doctorado y posdoctorado)",
+   "tipo": "Beca de investigación",
+   "para": "Estudiantes de doctorado e investigadores posdoctorales",
+   "entidad": "DAAD",
+   "cierre": "2027-03-11",
+   "nota": "Fecha de cierre para estancias que empiezan desde septiembre de 2027. Confírmala en el sitio del DAAD.",
+   "url": "https://www.daad.co/es/becas/becas-de-posgrado/doctorado-e-investigacion/"
+  },
+  {
+   "titulo": "Fulbright Colombia · Becas de maestría y doctorado en Estados Unidos (2027)",
+   "tipo": "Beca de posgrado",
+   "para": "Profesionales colombianos",
+   "entidad": "Comisión Fulbright Colombia",
+   "nota": "Fulbright anunciará en su sitio y redes las fechas de las convocatorias 2027.",
+   "url": "https://fulbright.edu.co/en/portfolio-academico/j-william-fulbright-program/"
+  },
+  {
+   "titulo": "Premios Internacionales L'Oréal-UNESCO 2027 · Ciencias físicas, matemáticas y computación",
+   "tipo": "Premio",
+   "para": "Investigadoras destacadas",
+   "entidad": "Fundación L'Oréal y UNESCO",
+   "nota": "Consulta los requisitos y la fecha de cierre en la oferta oficial.",
+   "url": "https://bogota.gov.co/boletin-oferta-internacional/premio-loreal-unesco-2027-para-mujeres-en-ciencia"
+  },
+  {
+   "titulo": "Premio Regional L'Oréal-UNESCO «Para las Mujeres en la Ciencia»",
+   "tipo": "Premio",
+   "para": "Investigadoras de Colombia, Ecuador y Perú",
+   "entidad": "L'Oréal Groupe y UNESCO",
+   "nota": "La edición 2026 estuvo abierta del 11 de febrero al 15 de mayo y entregó USD 10.000 por ganadora. La de 2027 está por anunciarse.",
+   "url": "https://www.forwomeninscience.com"
+  },
+  {
+   "titulo": "Becas para el Cambio · Maestrías y doctorados (Minciencias)",
+   "tipo": "Beca de posgrado",
+   "para": "Profesionales en Colombia y el exterior",
+   "entidad": "Minciencias e ICETEX",
+   "nota": "Los documentos de Minciencias prevén una segunda cohorte en 2027. Fechas por confirmar.",
+   "url": "https://minciencias.gov.co/convocatorias/convocatoria-becas-para-el-cambio-formacion-en-maestrias-y-doctorados"
+  },
+  {
+   "titulo": "Todas las convocatorias de Minciencias",
+   "tipo": "Financiación de proyectos",
+   "para": "Grupos, investigadores e instituciones",
+   "entidad": "Minciencias",
+   "nota": "Lista oficial de convocatorias abiertas y cerradas, con términos de referencia.",
+   "url": "https://minciencias.gov.co/convocatorias/todas"
+  }
+ ],
+ "noticias": [
+  {
+   "fecha": "2026-12-09",
+   "titulo": "Minciencias presenta la hoja de ruta científica de Colombia a 2030",
+   "resumen": "El ministerio proyecta movilizar cerca de $4,3 billones para ciencia durante 2027.",
+   "fuente": "HSB Noticias",
+   "url": "https://www.hsbnoticias.com/noticias/minciencias-traza-hoja-de-ruta-cientifica-a-2030-con-4-3-billones-para-2027"
+  },
+  {
+   "fecha": "2026-12-04",
+   "titulo": "Cumbre CAUCE 2026 reúne en Caldas a los actores de la ciencia del país",
+   "resumen": "La cumbre del Sistema Nacional de Ciencia, Tecnología e Innovación se transmitió desde Villamaría hasta el 4 de diciembre.",
+   "fuente": "Minciencias",
+   "url": "https://minciencias.gov.co/"
+  },
+  {
+   "fecha": "2026-11-23",
+   "titulo": "Final nacional de las Olimpiadas STEM+ Colombia 2026",
+   "resumen": "El equipo ganador representará a Colombia en una misión internacional STEM+ en Cochabamba (Bolivia) en marzo de 2027.",
+   "fuente": "Colombia Aprende",
+   "url": "https://www.colombiaaprende.edu.co/agenda/actualidad/final-nacional-de-las-olimpiadas-stem-colombia-2026-0"
+  },
+  {
+   "fecha": "2026-11-03",
+   "titulo": "Aprueban dos convocatorias de regalías por más de $1,4 billones para ciencia en las regiones",
+   "resumen": "El OCAD de Ciencia, Tecnología e Innovación abrió convocatorias para proyectos regionales y macroproyectos.",
+   "fuente": "Minciencias",
+   "url": "https://minciencias.gov.co/node/9636"
+  },
+  {
+   "fecha": "2026-10-02",
+   "titulo": "Se reactiva la alianza entre el Gobierno y COLFUTURO",
+   "resumen": "Con US$25 millones se respaldarán las cohortes 2026 y 2027 del Crédito-Beca; para 2027 se proyectan hasta 3.000 seleccionados.",
+   "fuente": "Minciencias",
+   "url": "https://minciencias.gov.co/sala_de_prensa/el-programa-talento-colombia-presenta-su-primer-logro-gobierno-reactiva-alianza-con"
+  },
+  {
+   "fecha": "2026-09-15",
+   "titulo": "Colombia pone su red diplomática al servicio de la ciencia",
+   "resumen": "Cancillería y Minciencias buscan conectar a la diáspora científica y atraer financiación y talento.",
+   "fuente": "Cancillería",
+   "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/colombia-pone-su-red-diplomatica-al-servicio-de-la-ciencia-la-tecnologia-y-la-innovacion"
+  },
+  {
+   "fecha": "2026-07-05",
+   "titulo": "Bucaramanga recibe la Olimpiada Internacional de Física",
+   "resumen": "La Universidad Antonio Nariño organizó en Bucaramanga la IPhO 2026, con delegaciones de 95 países.",
+   "fuente": "Vanguardia",
+   "url": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/07/05/bucaramanga-recibe-la-olimpiada-internacional-de-fisica-con-delegaciones-de-95-paises/"
+  }
+ ],
+ "cielo": [
+  {
+   "fecha": "2027-01-03",
+   "titulo": "Lluvia de meteoros Cuadrántidas",
+   "tipo": "Meteoros",
+   "detalle": "Máximo la noche del 3 al 4 de enero. Mejor después de medianoche, mirando al norte."
+  },
+  {
+   "fecha": "2027-02-20",
+   "titulo": "Eclipse penumbral de Luna",
+   "tipo": "Eclipse",
+   "detalle": "Visible desde Colombia al salir la Luna, hacia las 6:14 p. m. Es un oscurecimiento leve, difícil de notar a simple vista.",
+   "url": "https://www.minuto30.com/eclipses-2027-cuales-se-veran-colombia/464585/"
+  },
+  {
+   "fecha": "2027-03-20",
+   "titulo": "Equinoccio de marzo",
+   "tipo": "Estaciones",
+   "detalle": "El Sol cruza el ecuador celeste: el día y la noche duran casi lo mismo en todo el planeta."
+  },
+  {
+   "fecha": "2027-04-22",
+   "titulo": "Lluvia de meteoros Líridas",
+   "tipo": "Meteoros",
+   "detalle": "Máximo la noche del 22 al 23 de abril, en la madrugada."
+  },
+  {
+   "fecha": "2027-05-05",
+   "titulo": "Lluvia de meteoros Eta Acuáridas",
+   "tipo": "Meteoros",
+   "detalle": "Restos del cometa Halley. Desde Colombia se ven mejor que desde el hemisferio norte: madrugada del 5 al 6 de mayo, mirando al oriente."
+  },
+  {
+   "fecha": "2027-06-21",
+   "titulo": "Solsticio de junio",
+   "tipo": "Estaciones",
+   "detalle": "El Sol alcanza su punto más al norte en el cielo."
+  },
+  {
+   "fecha": "2027-08-02",
+   "titulo": "Eclipse total de Sol (no visible en Colombia)",
+   "tipo": "Eclipse",
+   "detalle": "El eclipse total más largo del siglo, con más de 6 minutos de totalidad en el norte de África. Desde Colombia solo se podrá ver por transmisiones en vivo.",
+   "url": "https://www.vanguardia.com/mundo/2026/09/08/eclipse-solar-de-2027-cuando-sera-y-donde-se-vera-el-fenomeno-de-mas-de-seis-minutos/"
+  },
+  {
+   "fecha": "2027-08-12",
+   "titulo": "Lluvia de meteoros Perseidas",
+   "tipo": "Meteoros",
+   "detalle": "Máximo la noche del 12 al 13 de agosto. Desde Colombia el radiante sale bajo por el noreste en la madrugada."
+  },
+  {
+   "fecha": "2027-08-17",
+   "titulo": "Eclipse penumbral de Luna",
+   "tipo": "Eclipse",
+   "detalle": "Visible desde Colombia de madrugada, con el máximo hacia las 2:14 a. m. Oscurecimiento leve de la Luna llena.",
+   "url": "https://www.minuto30.com/eclipses-2027-cuales-se-veran-colombia/464585/"
+  },
+  {
+   "fecha": "2027-09-23",
+   "titulo": "Equinoccio de septiembre",
+   "tipo": "Estaciones",
+   "detalle": "Segundo equinoccio del año."
+  },
+  {
+   "fecha": "2027-10-21",
+   "titulo": "Lluvia de meteoros Oriónidas",
+   "tipo": "Meteoros",
+   "detalle": "También son restos del cometa Halley. Máximo la noche del 21 al 22 de octubre."
+  },
+  {
+   "fecha": "2027-11-17",
+   "titulo": "Lluvia de meteoros Leónidas",
+   "tipo": "Meteoros",
+   "detalle": "Máximo la noche del 17 al 18 de noviembre, después de medianoche."
+  },
+  {
+   "fecha": "2027-12-13",
+   "titulo": "Lluvia de meteoros Gemínidas",
+   "tipo": "Meteoros",
+   "detalle": "Una de las más intensas del año. Máximo la noche del 13 al 14 de diciembre."
+  },
+  {
+   "fecha": "2027-12-22",
+   "titulo": "Solsticio de diciembre",
+   "tipo": "Estaciones",
+   "detalle": "El Sol alcanza su punto más al sur en el cielo."
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Planetario de Bogotá",
+   "tipo": "Planetario",
+   "ciudad": "Bogotá",
+   "rama": "Astronomía",
+   "detalle": "Funciones de domo, exposiciones y observaciones públicas. Su domo es el más grande del país.",
+   "url": "https://planetariodebogota.gov.co"
+  },
+  {
+   "nombre": "Observatorio Astronómico Nacional (UNAL)",
+   "tipo": "Observatorio",
+   "ciudad": "Bogotá",
+   "rama": "Astronomía",
+   "detalle": "El primer observatorio construido en América (1803), hoy parte de la Facultad de Ciencias de la UNAL. Investigación, posgrados y divulgación.",
+   "url": "https://es.wikipedia.org/wiki/Observatorio_Astron%C3%B3mico_Nacional_de_Colombia"
+  },
+  {
+   "nombre": "Maloka",
+   "tipo": "Centro de ciencia",
+   "ciudad": "Bogotá",
+   "rama": "Física",
+   "detalle": "Centro interactivo de ciencia y tecnología, con salas para todas las edades y domo de cine.",
+   "url": "https://maloka.org"
+  },
+  {
+   "nombre": "Jardín Botánico de Bogotá",
+   "tipo": "Jardín botánico",
+   "ciudad": "Bogotá",
+   "rama": "Biología",
+   "detalle": "Colecciones de flora andina y de páramo, investigación y educación ambiental.",
+   "url": "https://jbb.gov.co"
+  },
+  {
+   "nombre": "Museo Geológico Nacional (SGC)",
+   "tipo": "Museo",
+   "ciudad": "Bogotá",
+   "rama": "Ciencias de la Tierra",
+   "detalle": "Museo del Servicio Geológico Colombiano con minerales, rocas y fósiles del país.",
+   "url": "https://www.sgc.gov.co"
+  },
+  {
+   "nombre": "Instituto de Ciencias Naturales (UNAL)",
+   "tipo": "Museo",
+   "ciudad": "Bogotá",
+   "rama": "Biología",
+   "detalle": "Colecciones biológicas de referencia nacional, como el Herbario Nacional Colombiano. Consulta sus colecciones en línea.",
+   "url": "https://www.biovirtual.unal.edu.co/es/"
+  },
+  {
+   "nombre": "Parque Explora y Planetario de Medellín",
+   "tipo": "Centro de ciencia",
+   "ciudad": "Medellín",
+   "rama": "Astronomía",
+   "detalle": "Museo interactivo, acuario, vivario y planetario en un mismo lugar.",
+   "url": "https://www.parqueexplora.org"
+  },
+  {
+   "nombre": "Jardín Botánico de Medellín",
+   "tipo": "Jardín botánico",
+   "ciudad": "Medellín",
+   "rama": "Biología",
+   "detalle": "Colecciones vivas, herbario y programas de educación ambiental, con entrada libre.",
+   "url": "https://www.botanicomedellin.org"
+  },
+  {
+   "nombre": "Instituto Humboldt",
+   "tipo": "Instituto de investigación",
+   "ciudad": "Bogotá",
+   "rama": "Biología",
+   "detalle": "Investiga la biodiversidad de Colombia y publica datos abiertos sobre especies y ecosistemas.",
+   "url": "https://www.humboldt.org.co"
+  }
+ ],
+ "sociedades": [
+  {
+   "nombre": "Academia Colombiana de Ciencias Exactas, Físicas y Naturales",
+   "rama": "Todas",
+   "detalle": "Reúne a científicos destacados del país y publica la Revista de la Academia.",
+   "url": "https://accefyn.org.co"
+  },
+  {
+   "nombre": "Sociedad Colombiana de Matemáticas",
+   "rama": "Matemáticas",
+   "detalle": "Fundada en 1955. Organiza el Congreso Nacional de Matemáticas y publica con la UNAL la Revista Colombiana de Matemáticas.",
+   "url": "https://revistas.unal.edu.co/index.php/recolma"
+  },
+  {
+   "nombre": "Red de Astronomía de Colombia (RAC)",
+   "rama": "Astronomía",
+   "detalle": "Red de observatorios, planetarios, clubes y aficionados. Publica la Circular Astronómica y organiza un congreso nacional.",
+   "url": ""
+  },
+  {
+   "nombre": "Sociedad Colombiana de Física",
+   "rama": "Física",
+   "detalle": "Agrupa a físicos del país y organiza el Congreso Nacional de Física.",
+   "url": ""
+  }
+ ],
+ "estudiar": [
+  {
+   "nombre": "Buscador oficial de programas (SNIES)",
+   "detalle": "Consulta todos los pregrados, maestrías y doctorados aprobados en Colombia, por área, ciudad y universidad.",
+   "url": "https://hecaa.mineducacion.gov.co/consultaspublicas/programas"
+  },
+  {
+   "nombre": "Facultad de Ciencias · Universidad Nacional (Bogotá)",
+   "detalle": "Matemáticas, física, química, biología, geociencias, farmacia y astronomía.",
+   "url": "https://ciencias.bogota.unal.edu.co"
+  },
+  {
+   "nombre": "Facultad de Ciencias · Universidad de los Andes",
+   "detalle": "Pregrados, maestrías y doctorados en ciencias básicas.",
+   "url": "https://ciencias.uniandes.edu.co"
+  },
+  {
+   "nombre": "Grupos de investigación (Minciencias · ScienTI)",
+   "detalle": "Busca grupos reconocidos por Minciencias por área, institución y ciudad, para tesis o pasantías.",
+   "url": "https://minciencias.gov.co/"
+  }
+ ],
+ "colegios": [
+  {
+   "titulo": "Olimpiadas Colombianas (Universidad Antonio Nariño)",
+   "detalle": "Matemáticas, física, astronomía, biología, ciencias, computación y más, de primaria a grado 11. De aquí salen los equipos que representan a Colombia en las olimpiadas internacionales.",
+   "cuando": "Inscripciones a comienzos de año; en 2026 la ronda final fue a finales de mayo.",
+   "url": "https://oc.uan.edu.co"
+  },
+  {
+   "titulo": "Olimpiadas STEM+ Colombia (MinEducación)",
+   "detalle": "Equipos de colegios oficiales investigan y prototipan soluciones a problemas de su territorio. Se postulan a través de las secretarías de educación.",
+   "cuando": "En 2026 las inscripciones abrieron el 25 de febrero.",
+   "url": "https://www.mineducacion.gov.co/portal/micrositios-institucionales/Olimpiadas-STEM+-Colombia-2026/"
+  },
+  {
+   "titulo": "Olimpiada Colombiana de Química (UNAL)",
+   "detalle": "Organizada por la Facultad de Ciencias de la Universidad Nacional. Los medallistas pueden ir a la Olimpiada Iberoamericana.",
+   "cuando": "En 2025 las inscripciones fueron de mayo a julio.",
+   "url": "https://ciencias.bogota.unal.edu.co/wp-content/uploads/olimpiada_quimica_PDF.pdf"
+  },
+  {
+   "titulo": "Olimpiada de Matemáticas UIS para primaria",
+   "detalle": "Competencia de la Universidad Industrial de Santander para estudiantes de primaria, con prueba clasificatoria y selectiva.",
+   "cuando": "En 2026 las inscripciones cerraron el 2 de septiembre.",
+   "url": "https://comunicaciones.uis.edu.co/?p=75153"
+  },
+  {
+   "titulo": "Olimpiadas Matemáticas UTB",
+   "detalle": "Para estudiantes de grados 9, 10 y 11 de la región Caribe, con becas para los ganadores.",
+   "cuando": "La edición 2026 se lanzó en abril.",
+   "url": "https://www.eluniversal.com.co/cartagena/2026/04/14/utb-lanza-olimpiadas-matematicas-2026-con-becas-para-ganadores/"
+  }
+ ],
+ "cientificos": [
+  {
+   "nombre": "Francisco José de Caldas",
+   "años": "1768–1816",
+   "rama": "Astronomía",
+   "texto": "Naturalista, geógrafo y astrónomo de Popayán. Dirigió el Observatorio Astronómico de Bogotá e ideó un método para calcular la altitud a partir de la temperatura de ebullición del agua.",
+   "url": "https://es.wikipedia.org/wiki/Francisco_Jos%C3%A9_de_Caldas"
+  },
+  {
+   "nombre": "José Celestino Mutis",
+   "años": "1732–1808",
+   "rama": "Biología",
+   "texto": "Médico y botánico nacido en Cádiz. Dirigió la Real Expedición Botánica del Nuevo Reino de Granada, que documentó miles de plantas en láminas de enorme valor científico.",
+   "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Celestino_Mutis"
+  },
+  {
+   "nombre": "Julio Garavito Armero",
+   "años": "1865–1920",
+   "rama": "Matemáticas",
+   "texto": "Matemático, astrónomo e ingeniero bogotano, director del Observatorio Astronómico Nacional. Un cráter de la Luna lleva su nombre.",
+   "url": "https://es.wikipedia.org/wiki/Julio_Garavito_Armero"
+  },
+  {
+   "nombre": "Ángela Restrepo Moreno",
+   "años": "1931–2022",
+   "rama": "Biología",
+   "texto": "Microbióloga de Medellín, referente mundial en el estudio de hongos que causan enfermedades, en especial la paracoccidioidomicosis.",
+   "url": "https://es.wikipedia.org/wiki/%C3%81ngela_Restrepo_Moreno"
+  },
+  {
+   "nombre": "Rodolfo Llinás",
+   "años": "n. 1934",
+   "rama": "Biología",
+   "texto": "Neurocientífico bogotano. Sus estudios sobre la electricidad de las neuronas cambiaron la forma de entender el cerebro.",
+   "url": "https://es.wikipedia.org/wiki/Rodolfo_Llin%C3%A1s"
+  },
+  {
+   "nombre": "Nubia Muñoz",
+   "años": "n. 1940",
+   "rama": "Biología",
+   "texto": "Epidemióloga caleña. Sus investigaciones mostraron que el virus del papiloma humano causa el cáncer de cuello uterino, base para la vacuna contra el VPH.",
+   "url": "https://es.wikipedia.org/wiki/Nubia_Mu%C3%B1oz"
+  }
+ ]
+}
