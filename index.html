@@ -136,7 +136,7 @@ dialog#pdlg::backdrop{background:rgba(13,24,56,.6)}
 .mapw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;margin-top:10px;align-items:start}
 @media(max-width:760px){.mapw{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="hero" aria-label="Portada">
+<section class="hero" id="inicio" aria-label="Portada">
  <nav class="wrap topnav" aria-label="Secciones">
   <a href="#agenda">Agenda</a><a href="#oportunidades">Becas y premios</a><a href="#cielo">Cielo</a><a href="#noticias">Noticias</a><a href="#tuciudad">Tu ciudad</a><a href="#directorio">Dónde aprender</a><a href="#colegios">Colegios</a><a href="#cientificos">Científicos</a><a href="#suscribete" class="hl">Suscríbete</a>
  </nav>
@@ -260,7 +260,7 @@ main.wrap{padding:64px 20px 60px}
   </div>
  </details>
  <div class="fmain">
-  <div class="res"><h2 id="ttl">Próximos eventos</h2><span id="cnt"></span></div>
+  <div class="res"><h2 id="ttl">Próximos eventos</h2><a class="totop" href="#inicio">↑ Arriba</a><span id="cnt"></span></div>
   <div id="out"></div>
  </div>
 </main>
@@ -508,28 +508,37 @@ dialog#ficha::backdrop{background:rgba(13,24,56,.6)}
 @media(max-width:900px){.news{grid-template-columns:minmax(0,1fr)}.nw.big{grid-column:auto;grid-row:auto}.tccols,.dcols,.subgrid{grid-template-columns:minmax(0,1fr)}.moons{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #fbody [data-ficha]{display:none}
 @media(max-width:700px){.topnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.topnav a{white-space:nowrap;flex:none}}
+
+.xhead h2{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.totop{font:800 14px "Public Sans",sans-serif;color:#13285c;background:#fff;border:1.5px solid #13285c;border-radius:999px;padding:7px 14px;text-decoration:none;letter-spacing:0;white-space:nowrap}
+.totop:hover{background:#13285c;color:#fff}
+.res .totop{margin-left:auto;margin-right:12px}
+.xhead{max-width:none}.xhead p{max-width:760px}
+.totopf{position:fixed;right:16px;bottom:16px;z-index:30;display:inline-flex;align-items:center;gap:6px;background:#ffd23f;color:#13285c;font:800 15px "Public Sans",sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(13,24,56,.3)}
+.totopf[hidden]{display:none}
+.totopf:hover{background:#13285c;color:#fff}
 </style>
 
 <section class="xsec wrap" id="oportunidades" aria-labelledby="opT">
- <div class="xhead"><h2 id="opT">Becas, premios y convocatorias</h2><p>Oportunidades para estudiar, investigar y ser reconocido. Revisa siempre las condiciones en el sitio oficial.</p></div>
+ <div class="xhead"><h2 id="opT">Becas, premios y convocatorias<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Oportunidades para estudiar, investigar y ser reconocido. Revisa siempre las condiciones en el sitio oficial.</p></div>
  <div class="opgrid" id="opgrid"><p class="empty-s">Cargando…</p></div>
 </section>
 <section class="xsec wrap" id="cielo" aria-labelledby="ciT">
- <div class="xhead"><h2 id="ciT">El cielo desde Colombia</h2><p>Fases de la Luna, eclipses y lluvias de meteoros. Las fases son aproximadas (±1 día).</p></div>
+ <div class="xhead"><h2 id="ciT">El cielo desde Colombia<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Fases de la Luna, eclipses y lluvias de meteoros. Las fases son aproximadas (±1 día).</p></div>
  <div class="moons" id="moons"></div>
  <div class="skylist" id="skylist"></div>
 </section>
 <section class="xsec wrap" id="noticias" aria-labelledby="noT">
- <div class="xhead"><h2 id="noT">Noticias de la ciencia en Colombia</h2><p>Titulares recientes, con enlace a la fuente original.</p></div>
+ <div class="xhead"><h2 id="noT">Noticias de la ciencia en Colombia<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Titulares recientes, con enlace a la fuente original.</p></div>
  <div class="news" id="news"></div>
 </section>
 <section class="xsec wrap" id="tuciudad" aria-labelledby="tcT">
- <div class="xhead"><h2 id="tcT">Ciencia en tu ciudad</h2><p>Elige una ciudad y mira sus próximos eventos y los lugares para aprender ciencia.</p></div>
+ <div class="xhead"><h2 id="tcT">Ciencia en tu ciudad<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Elige una ciudad y mira sus próximos eventos y los lugares para aprender ciencia.</p></div>
  <label class="tcsel"><span>Ciudad</span><select id="tcity"></select></label>
  <div class="tcout" id="tcout"></div>
 </section>
 <section class="xsec wrap" id="directorio" aria-labelledby="diT">
- <div class="xhead"><h2 id="diT">Dónde aprender y estudiar ciencia</h2><p>Planetarios, observatorios, museos, jardines botánicos, institutos, sociedades científicas y posgrados.</p></div>
+ <div class="xhead"><h2 id="diT">Dónde aprender y estudiar ciencia<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Planetarios, observatorios, museos, jardines botánicos, institutos, sociedades científicas y posgrados.</p></div>
  <div class="dfil" id="dfil"></div>
  <div class="places" id="places"></div>
  <div class="dcols">
@@ -538,15 +547,15 @@ dialog#ficha::backdrop{background:rgba(13,24,56,.6)}
  </div>
 </section>
 <section class="xsec wrap" id="colegios" aria-labelledby="coT">
- <div class="xhead"><h2 id="coT">Para colegios</h2><p>Olimpiadas y competencias de ciencias para estudiantes de primaria y bachillerato.</p></div>
+ <div class="xhead"><h2 id="coT">Para colegios<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Olimpiadas y competencias de ciencias para estudiantes de primaria y bachillerato.</p></div>
  <div class="opgrid" id="cols"></div>
 </section>
 <section class="xsec wrap" id="cientificos" aria-labelledby="ccT">
- <div class="xhead"><h2 id="ccT">Científicos colombianos</h2><p>Personas que marcaron la ciencia del país.</p></div>
+ <div class="xhead"><h2 id="ccT">Científicos colombianos<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Personas que marcaron la ciencia del país.</p></div>
  <div class="sci" id="sci"></div>
 </section>
 <section class="xsec wrap" id="suscribete" aria-labelledby="suT">
- <div class="xhead"><h2 id="suT">Lleva la agenda contigo</h2><p>Agrega los eventos a tu calendario o recibe el resumen semanal por correo.</p></div>
+ <div class="xhead"><h2 id="suT">Lleva la agenda contigo<a class="totop" href="#inicio" aria-label="Volver al comienzo de la página">↑ Arriba</a></h2><p>Agrega los eventos a tu calendario o recibe el resumen semanal por correo.</p></div>
  <div class="subgrid">
   <div class="subbox">
    <h3>Calendario</h3>
@@ -968,5 +977,7 @@ src="https://c.statcounter.com/13382310/0/40095849/1/"
 alt="hit counter"
 referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 <!-- End of Statcounter Code -->
+<a class="totopf" id="totopf" href="#inicio" aria-label="Volver al comienzo de la página" hidden><span aria-hidden="true">↑</span> Inicio</a>
+<script>(function(){var b=document.getElementById("totopf"),h=document.getElementById("inicio");function u(){b.hidden=!(window.scrollY>(h?h.offsetHeight:600))}window.addEventListener("scroll",u,{passive:true});u();document.addEventListener("click",function(e){var a=e.target.closest('a[href="#inicio"]');if(!a)return;e.preventDefault();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});try{history.replaceState(null,"",location.pathname+location.search)}catch(x){}})})();</script>
 </body>
 </html>
