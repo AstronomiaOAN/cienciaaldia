@@ -517,7 +517,9 @@ dialog#ficha::backdrop{background:rgba(13,24,56,.6)}
 .totopf{position:fixed;right:16px;bottom:16px;z-index:30;display:inline-flex;align-items:center;gap:6px;background:#ffd23f;color:#13285c;font:800 15px "Public Sans",sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(13,24,56,.3)}
 .totopf[hidden]{display:none}
 .totopf:hover{background:#13285c;color:#fff}
-.hero .sub{font-size:clamp(16px,1.75vw,23px);text-wrap:balance}
+.brand>div{flex:1 1 auto;min-width:0;container-type:inline-size}
+.hero .sub{white-space:nowrap;font-size:min(24px,calc(100cqi / 21.5))}
+@media(max-width:520px){.brand svg{width:72px}}
 </style>
 
 <section class="xsec wrap" id="oportunidades" aria-labelledby="opT">
