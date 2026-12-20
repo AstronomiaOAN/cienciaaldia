@@ -1,10 +1,30 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ciencia al día · Agenda científica de Colombia</title>
-<meta name="description" content="Agenda científica de Colombia: congresos, simposios, escuelas y talleres de ciencias en todo el país, actualizada cada día.">
+<meta name="description" content="Eventos científicos en Colombia: congresos, simposios, escuelas y talleres de matemáticas, física, química, biología, ciencias de la Tierra, astronomía y farmacia. Además becas, cielo, noticias y lugares de ciencia. Se actualiza cada día.">
+<link rel="canonical" href="https://www.cienciaaldia.co/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#13285c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ciencia al día">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://www.cienciaaldia.co/">
+<meta property="og:title" content="Ciencia al día · Agenda científica de Colombia y mucho más">
+<meta property="og:description" content="Congresos, simposios y escuelas de ciencias en Colombia, además de becas, cielo, noticias y lugares de ciencia. Se actualiza cada día.">
+<meta property="og:image" content="https://www.cienciaaldia.co/og-imagen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ciencia al día: agenda científica de Colombia y mucho más">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ciencia al día · Agenda científica de Colombia y mucho más">
+<meta name="twitter:description" content="Congresos, simposios y escuelas de ciencias en Colombia, además de becas, cielo y lugares de ciencia.">
+<meta name="twitter:image" content="https://www.cienciaaldia.co/og-imagen.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://www.cienciaaldia.co/#sitio", "url": "https://www.cienciaaldia.co/", "name": "Ciencia al día", "alternateName": "Agenda científica de Colombia", "description": "Eventos científicos en Colombia: congresos, simposios, escuelas y talleres de matemáticas, física, química, biología, ciencias de la Tierra, astronomía y farmacia. Además becas, cielo, noticias y lugares de ciencia. Se actualiza cada día.", "inLanguage": "es-CO", "publisher": {"@id": "https://www.cienciaaldia.co/#org"}}, {"@type": "Organization", "@id": "https://www.cienciaaldia.co/#org", "name": "Ciencia al día", "url": "https://www.cienciaaldia.co/", "logo": "https://www.cienciaaldia.co/icono-512.png", "areaServed": {"@type": "Country", "name": "Colombia"}}]}</script>
 <meta name="claude:search" content="Ciencia al día, la agenda científica de Colombia: congresos, simposios, escuelas y talleres de matemáticas, física, química, biología, ciencias de la Tierra, astronomía y farmacia, con buscador, mapa, filtros, calendario y formulario para proponer eventos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Public+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -961,6 +981,28 @@ fetch("data/eventos.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r
  const set=b=>{document.body.dataset.bg=b;document.querySelectorAll(".bgpick button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.bg==b));};
  let b="noche";
  set(b);
+})();
+</script>
+<script>
+/* Datos estructurados de eventos para buscadores (schema.org/Event) */
+(function(){
+ function add(d){try{
+  var hoy=new Date().toISOString().slice(0,10);
+  var L=(d.eventos||[]).filter(function(e){return e.inicio&&(e.fin||e.inicio)>=hoy}).slice(0,60).map(function(e){
+   var virt=/virtual/i.test(e.modalidad||""),hib=/h[ií]brid/i.test(e.modalidad||"");
+   var place={"@type":"Place","name":(e.institucion||"").split(" · ")[0]||e.ciudad,"address":{"@type":"PostalAddress","addressLocality":e.ciudad,"addressCountry":"CO"}};
+   return {"@type":"Event","name":e.titulo,"startDate":e.inicio,"endDate":e.fin||e.inicio,
+    "eventStatus":"https://schema.org/EventScheduled",
+    "eventAttendanceMode":virt?"https://schema.org/OnlineEventAttendanceMode":hib?"https://schema.org/MixedEventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+    "location":virt?{"@type":"VirtualLocation","url":e.url}:hib?[place,{"@type":"VirtualLocation","url":e.url}]:place,
+    "description":(e.tipo||"Evento")+" de "+(e.area||"ciencias")+(e.temas&&e.temas.length?": "+e.temas.join(", "):"")+". "+(e.ciudad||"")+", Colombia.",
+    "organizer":(e.institucion||"").split(" · ").filter(Boolean).map(function(n){return {"@type":"Organization","name":n}}),
+    "image":"https://www.cienciaaldia.co/og-imagen.jpg","url":e.url,"inLanguage":"es"}});
+  if(!L.length)return;
+  var s=document.createElement("script");s.type="application/ld+json";s.id="ld-eventos";
+  s.textContent=JSON.stringify({"@context":"https://schema.org","@graph":L});document.head.appendChild(s);
+ }catch(x){}}
+ fetch("data/eventos.json",{cache:"no-store"}).then(function(r){return r.json()}).then(add).catch(function(){});
 })();
 </script>
 <!-- Default Statcounter code for Ciencia al Día
