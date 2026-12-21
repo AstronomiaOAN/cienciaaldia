@@ -541,6 +541,20 @@ dialog#ficha::backdrop{background:rgba(13,24,56,.6)}
 .brand>div{flex:1 1 auto;min-width:0;container-type:inline-size}
 .hero .sub{white-space:nowrap;font-size:min(24px,calc(100cqi / 21.5))}
 @media(max-width:520px){.brand svg{width:72px}}
+
+/* Tarjetas más compactas */
+.ev2 .eb{min-height:96px;padding:14px 20px;gap:16px}
+.ev2 .ed{width:70px;height:70px}
+.ev2 .ed b{font-size:30px}
+.ev2 .ebody{padding:16px 20px 16px}
+.ev2 .einfo{margin-top:10px;gap:5px;font-size:15px}
+.ev2 .einfo svg{width:18px;height:18px}
+.ev2 .call{margin-top:10px;padding:6px 10px;font-size:14px}
+.ev2 .chips2{margin-top:10px}
+.ev2 .acts{margin-top:12px;gap:4px}
+.ev2 .acts a,.ev2 .acts button{min-height:28px;padding:0 7px;font-size:11.5px;font-weight:600;border-radius:6px;gap:4px}
+@media(max-width:480px){.ev2 .acts{gap:3px}.ev2 .acts a,.ev2 .acts button{min-height:32px;padding:0 6px}.ev2 .ebody{padding:14px 14px}}
+.ev2 .acts .ai{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style>
 
 <section class="xsec wrap" id="oportunidades" aria-labelledby="opT">
@@ -726,10 +740,10 @@ function card(e){
  +(callOpen(e)?'<div class="call">Convocatoria abierta: '+esc(e.convocatoria)+(cl?' · <b>cierra en '+cd+(cd==1?' día':' días')+'</b>':'')+'</div>':'')
  +'<div class="chips2">'+temas.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>'
  +'<div class="acts"><button type="button" data-save="'+esc(e.id)+'" class="'+(saved.has(e.id)?'on':'')+'" aria-pressed="'+saved.has(e.id)+'">'+(saved.has(e.id)?'★ Guardado':'☆ Guardar')+'</button>'
- +(a&&!past?'<a href="'+esc(gcal(e))+'" target="_blank" rel="noopener">＋ Google Calendar</a>':'')
- +'<a href="https://wa.me/?text='+encodeURIComponent(e.titulo+" · "+range(e)+" · "+e.ciudad+" "+link(e))+'" target="_blank" rel="noopener">WhatsApp</a>'
- +'<button type="button" data-ficha="'+esc(e.id)+'">Ver ficha</button><button type="button" data-copy="'+esc(e.id)+'">Copiar enlace</button>'
- +'<a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">Sitio oficial ↗</a></div></div></article>';
+ +(a&&!past?'<a href="'+esc(gcal(e))+'" target="_blank" rel="noopener"  title="Agregar a Google Calendar">＋ Calendario</a>':'')
+ +'<a href="https://wa.me/?text='+encodeURIComponent(e.titulo+" · "+range(e)+" · "+e.ciudad+" "+link(e))+'" target="_blank" rel="noopener" title="Compartir por WhatsApp" aria-label="Compartir por WhatsApp"><svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2.2 2.3 4.4 5 5l1.3-1.2-1.8-1-1 .6c-.9-.4-1.8-1.3-2.2-2.2l.6-1-1-1.8z"/></svg></a>'
+ +'<button type="button" data-ficha="'+esc(e.id)+'">Ficha</button><button type="button" data-copy="'+esc(e.id)+'" title="Copiar enlace" aria-label="Copiar enlace"><svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></button>'
+ +'<a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">Sitio ↗</a></div></div></article>';
 }
 function renderFront(){
  const up=EV.filter(e=>pd(e.inicio)&&end(e)>=today).sort((a,b)=>pd(a.inicio)-pd(b.inicio));
